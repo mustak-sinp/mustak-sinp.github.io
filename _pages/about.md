@@ -102,32 +102,6 @@ html[data-theme="dark"] {
     color: var(--global-bg-color);
   }
 
-  /* Featured research achievement */
-  .featured-research {
-    border-left: 4px solid var(--global-theme-color);
-    background: var(--home-tint);
-    border-radius: 4px;
-    padding: 18px 22px;
-    margin: 24px 0;
-  }
-
-  .featured-label {
-    color: var(--global-theme-color);
-    font-size: 0.72rem;
-    font-weight: 600;
-    letter-spacing: 1.5px;
-    margin-bottom: 8px;
-  }
-
-  .featured-research h5 {
-    font-weight: 500;
-    margin-bottom: 8px;
-  }
-
-  .featured-research p {
-    margin-bottom: 8px;
-  }
-
   /* Horizontal section dividers */
   .home-section {
     clear: both;
@@ -160,11 +134,18 @@ html[data-theme="dark"] {
   /* Research highlight cards */
   .home-research-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 16px;
   }
 
+  .home-research-grid > .home-research-card {
+    grid-column: span 2;
+  }
+
   .home-research-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
     background: var(--global-card-bg-color);
     border: 1px solid var(--home-divider);
     border-radius: 6px;
@@ -176,10 +157,39 @@ html[data-theme="dark"] {
     border-color: var(--global-theme-color);
   }
 
-  .home-research-card i {
-    font-size: 1.6rem;
-    color: var(--global-theme-color);
-    margin-bottom: 14px;
+  .home-research-figure {
+    margin: 0 0 15px;
+    width: 100%;
+  }
+
+  .home-research-figure img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 4px;
+    padding: 8px;
+  }
+
+  .home-research-figure figcaption {
+    font-size: 0.72rem;
+    line-height: 1.35;
+    color: var(--global-text-color);
+    opacity: 0.8;
+    margin-top: 6px;
+  }
+
+  .home-research-card .research-card-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-top: auto;
+  }
+
+  .home-research-card .research-recognition {
+    font-size: 0.8rem;
   }
 
   .home-research-card h5 {
@@ -195,6 +205,8 @@ html[data-theme="dark"] {
 
   .home-research-card a {
     font-size: 0.82rem;
+    margin-top: auto;
+    align-self: flex-start;
   }
 
   /* Selected publications */
@@ -268,6 +280,10 @@ html[data-theme="dark"] {
       grid-template-columns: 1fr;
     }
 
+    .home-research-grid > .home-research-card {
+      grid-column: auto;
+    }
+
     .home-section-header h2 {
       font-size: 1.5rem;
     }
@@ -297,20 +313,6 @@ html[data-theme="dark"] {
   <a href="{{ '/contact/' | relative_url }}">Contact</a>
 </div>
 
-<div class="featured-research">
-  <div class="featured-label">RESEARCH HIGHLIGHT</div>
-  <h5>Tackling the cosmological lithium problem</h5>
-  <p>
-    Our experimental investigation of the cosmological lithium problem
-    was featured among CERN's ten scientific highlights commemorating
-    a decade of HIE-ISOLDE.
-  </p>
-  <a href="https://home.cern/hie-isolde-10-years-10-highlights/"
-     target="_blank" rel="noopener noreferrer">
-    Read the CERN article &rarr;
-  </a>
-</div>
-
 <section class="home-section">
   <div class="home-section-header">
     <h2>research highlights</h2>
@@ -318,37 +320,115 @@ html[data-theme="dark"] {
   </div>
   <div class="home-research-grid">
     <div class="home-research-card">
-      <i class="fa-solid fa-atom" aria-hidden="true"></i>
-      <h5>Nuclear Astrophysics</h5>
+      {% assign research_image = site.static_files | where: "path", "/assets/img/research/lithium_problem.png" | first %}
+      {% if research_image %}
+      <figure class="home-research-figure">
+        <a href="{{ '/assets/img/research/lithium_problem.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+          <img src="{{ '/assets/img/research/lithium_problem.png' | relative_url }}" alt="Astrophysical S-factor for the 7Be(d,p) reaction" loading="lazy">
+        </a>
+        <figcaption>Ali and co-authors, Phys. Rev. Lett. 128, 252701 (2022), Fig. 5</figcaption>
+      </figure>
+      {% endif %}
+      <h5>The Cosmological Lithium Problem</h5>
       <p>
-        Experimental investigations of nuclear reactions relevant
-        to stellar evolution, nucleosynthesis and the early Universe.
+        Experimental studies of <sup>7</sup>Be-induced reactions to assess whether nuclear processes can explain the discrepancy between predicted and observed primordial lithium abundances.
       </p>
-      <a href="https://doi.org/10.1103/PhysRevLett.128.252701">
-        Featured publication &rarr;
-      </a>
+      <div class="research-card-links">
+        <a href="https://doi.org/10.1103/PhysRevLett.128.252701">Featured publication &rarr;</a>
+        <a class="research-recognition" href="https://home.cern/hie-isolde-10-years-10-highlights/" target="_blank" rel="noopener noreferrer">
+          Featured among CERN's ten HIE-ISOLDE scientific highlights &rarr;
+        </a>
+      </div>
     </div>
     <div class="home-research-card">
-      <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
-      <h5>Charge-Exchange Reactions</h5>
+      {% assign research_image = site.static_files | where: "path", "/assets/img/research/isovector_resonances.png" | first %}
+      {% if research_image %}
+      <figure class="home-research-figure">
+        <a href="{{ '/assets/img/research/isovector_resonances.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+          <img src="{{ '/assets/img/research/isovector_resonances.png' | relative_url }}" alt="Spin-transfer and non-spin-transfer isovector response distributions" loading="lazy">
+        </a>
+        <figcaption>Ali and co-authors, Phys. Rev. C 112, 024602 (2025)</figcaption>
+      </figure>
+      {% endif %}
+      <h5>Probing Isovector Giant Resonances</h5>
       <p>
-        Probing nuclear structure, isovector excitations and
-        weak interaction strengths through charge-exchange reactions.
+        Using charge-exchange reactions to probe spin-transfer and non-spin-transfer isovector excitations and investigate the collective response of atomic nuclei.
       </p>
-      <a href="https://doi.org/10.1103/48q9-fngt">
-        Featured publication &rarr;
-      </a>
+      <div class="research-card-links">
+        <a href="https://doi.org/10.1103/48q9-fngt">Featured publication &rarr;</a>
+      </div>
     </div>
     <div class="home-research-card">
-      <i class="fa-solid fa-flask" aria-hidden="true"></i>
-      <h5>FRENA at SINP</h5>
+      {% assign research_image = site.static_files | where: "path", "/assets/img/research/be7_breakup.png" | first %}
+      {% if research_image %}
+      <figure class="home-research-figure">
+        <a href="{{ '/assets/img/research/be7_breakup.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+          <img src="{{ '/assets/img/research/be7_breakup.png' | relative_url }}" alt="Relative-energy distribution of the helium-3 and alpha breakup fragments" loading="lazy">
+        </a>
+        <figcaption>Mitra and co-authors, Phys. Lett. B 884, 141192 (2027)</figcaption>
+      </figure>
+      {% endif %}
+      <h5>Exclusive Breakup of <sup>7</sup>Be</h5>
       <p>
-        Developing a dedicated experimental programme in
-        low-energy charged-particle nuclear astrophysics.
+        First exclusive measurement of the breakup of the weakly bound, proton-rich radioactive nucleus <sup>7</sup>Be on <sup>12</sup>C at 5 MeV/u, exploring its breakup dynamics.
       </p>
-      <a href="{{ '/opportunities/' | relative_url }}">
-        Research opportunities &rarr;
-      </a>
+      <div class="research-card-links">
+        <a href="https://doi.org/10.1016/j.physletb.2026.141192">Featured publication &rarr;</a>
+      </div>
+    </div>
+    <div class="home-research-card">
+      {% assign research_image = site.static_files | where: "path", "/assets/img/research/li7_palpha.png" | first %}
+      {% if research_image %}
+      <figure class="home-research-figure">
+        <a href="{{ '/assets/img/research/li7_palpha.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+          <img src="{{ '/assets/img/research/li7_palpha.png' | relative_url }}" alt="Measured astrophysical S-factor for the lithium-7 proton-alpha reaction" loading="lazy">
+        </a>
+        <figcaption>Pai and co-authors, Phys. Rev. C 113, 045804 (2026), Fig. 3</figcaption>
+      </figure>
+      {% endif %}
+      <h5><sup>7</sup>Li(p,&alpha;)&alpha; and Stellar Nucleosynthesis</h5>
+      <p>
+        Direct measurement of the <sup>7</sup>Li(p,&alpha;)<sup>4</sup>He reaction at astrophysical energies to constrain lithium destruction rates in stars.
+      </p>
+      <div class="research-card-links">
+        <a href="https://doi.org/10.1103/hlq9-7fyd">Featured publication &rarr;</a>
+      </div>
+    </div>
+    <div class="home-research-card">
+      {% assign research_image = site.static_files | where: "path", "/assets/img/research/o16_anc.png" | first %}
+      {% if research_image %}
+      <figure class="home-research-figure">
+        <a href="{{ '/assets/img/research/o16_anc.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+          <img src="{{ '/assets/img/research/o16_anc.png' | relative_url }}" alt="E1 and E2 astrophysical S-factors for carbon-12 alpha capture" loading="lazy">
+        </a>
+        <figcaption>Kundalia and co-authors, Phys. Lett. B 869, 139836 (2025), Fig. 5</figcaption>
+      </figure>
+      {% endif %}
+      <h5><sup>16</sup>O ANC and the <sup>12</sup>C(&alpha;,&gamma;)<sup>16</sup>O Reaction</h5>
+      <p>
+        Determining asymptotic normalization coefficients of <sup>16</sup>O states through &alpha;-transfer reactions to constrain the helium-burning reaction that shapes the stellar carbon-to-oxygen ratio.
+      </p>
+      <div class="research-card-links">
+        <a href="https://doi.org/10.1016/j.physletb.2025.139836">Featured publication &rarr;</a>
+      </div>
+    </div>
+    <div class="home-research-card">
+      {% assign research_image = site.static_files | where: "path", "/assets/img/research/triple_alpha.png" | first %}
+      {% if research_image %}
+      <figure class="home-research-figure">
+        <a href="{{ '/assets/img/research/triple_alpha.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
+          <img src="{{ '/assets/img/research/triple_alpha.png' | relative_url }}" alt="Temperature-dependent triple-alpha reaction rate" loading="lazy">
+        </a>
+        <figcaption>R. Santra and Sk Mustak Ali, Phys. Lett. B 867, 139621 (2025)</figcaption>
+      </figure>
+      {% endif %}
+      <h5>Constraining the Triple-Alpha Reaction Rate</h5>
+      <p>
+        Using <i>R</i>-matrix modeling of &alpha;+&alpha; scattering and <sup>8</sup>Be(&alpha;,&gamma;)<sup>12</sup>C capture to establish new limits on the triple-alpha reaction rate that governs carbon production during stellar helium burning.
+      </p>
+      <div class="research-card-links">
+        <a href="https://doi.org/10.1016/j.physletb.2025.139621">Featured publication &rarr;</a>
+      </div>
     </div>
   </div>
 </section>
