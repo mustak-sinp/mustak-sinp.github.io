@@ -6,6 +6,15 @@ description: Journal publications, conference proceedings, and newsletters.
 nav: true
 nav_order: 3
 ---
+<style>
+  .publications h2.bibliography {
+    color: #808080;
+  }
+
+  html[data-theme="dark"] .publications h2.bibliography {
+    color: #aaaaaa;
+  }
+</style>
 
 {% include bib_search.liquid %}
 
