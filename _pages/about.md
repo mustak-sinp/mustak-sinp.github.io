@@ -162,14 +162,19 @@ html[data-theme="dark"] {
     width: 100%;
   }
 
+  .home-research-figure > a {
+    display: block;
+    width: 100%;
+  }
+
   .home-research-figure img {
     display: block;
     width: 100%;
-    height: 180px;
+    height: 250px;
     object-fit: contain;
     background: #ffffff;
     border-radius: 4px;
-    padding: 8px;
+    padding: 2px;
   }
 
   .home-research-figure figcaption {
@@ -326,7 +331,7 @@ html[data-theme="dark"] {
         <a href="{{ '/assets/img/research/lithium_problem.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
           <img src="{{ '/assets/img/research/lithium_problem.png' | relative_url }}" alt="Astrophysical S-factor for the 7Be(d,p) reaction" loading="lazy">
         </a>
-        <figcaption>Ali and co-authors, Phys. Rev. Lett. 128, 252701 (2022), Fig. 5</figcaption>
+        <figcaption>Sk M. Ali <i>et al.</i>, <i>Phys. Rev. Lett.</i> <strong>128</strong>, 252701 (2022), Fig. 5</figcaption>
       </figure>
       {% endif %}
       <h5>The Cosmological Lithium Problem</h5>
@@ -347,7 +352,7 @@ html[data-theme="dark"] {
         <a href="{{ '/assets/img/research/isovector_resonances.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
           <img src="{{ '/assets/img/research/isovector_resonances.png' | relative_url }}" alt="Spin-transfer and non-spin-transfer isovector response distributions" loading="lazy">
         </a>
-        <figcaption>Ali and co-authors, Phys. Rev. C 112, 024602 (2025)</figcaption>
+        <figcaption>Sk M. Ali <i>et al.</i>, <i>Phys. Rev. C</i> <strong>112</strong>, 024602 (2025)</figcaption>
       </figure>
       {% endif %}
       <h5>Probing Isovector Giant Resonances</h5>
@@ -363,9 +368,9 @@ html[data-theme="dark"] {
       {% if research_image %}
       <figure class="home-research-figure">
         <a href="{{ '/assets/img/research/be7_breakup.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
-          <img src="{{ '/assets/img/research/be7_breakup.png' | relative_url }}" alt="Relative-energy distribution of the helium-3 and alpha breakup fragments" loading="lazy">
+          <img src="{{ '/assets/img/research/be7_breakup.png' | relative_url }}" alt="Experimental breakup-fragment distributions for beryllium-7 on carbon-12" loading="lazy">
         </a>
-        <figcaption>Mitra and co-authors, Phys. Lett. B 884, 141192 (2027)</figcaption>
+        <figcaption>R. Mitra <i>et al.</i>, <i>Phys. Lett. B</i> <strong>884</strong>, 141192 (2027)</figcaption>
       </figure>
       {% endif %}
       <h5>Exclusive Breakup of <sup>7</sup>Be</h5>
@@ -383,7 +388,7 @@ html[data-theme="dark"] {
         <a href="{{ '/assets/img/research/li7_palpha.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
           <img src="{{ '/assets/img/research/li7_palpha.png' | relative_url }}" alt="Measured astrophysical S-factor for the lithium-7 proton-alpha reaction" loading="lazy">
         </a>
-        <figcaption>Pai and co-authors, Phys. Rev. C 113, 045804 (2026), Fig. 3</figcaption>
+        <figcaption>H. Pai <i>et al.</i>, <i>Phys. Rev. C</i> <strong>113</strong>, 045804 (2026), Fig. 3</figcaption>
       </figure>
       {% endif %}
       <h5><sup>7</sup>Li(p,&alpha;)&alpha; and Stellar Nucleosynthesis</h5>
@@ -399,9 +404,9 @@ html[data-theme="dark"] {
       {% if research_image %}
       <figure class="home-research-figure">
         <a href="{{ '/assets/img/research/o16_anc.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
-          <img src="{{ '/assets/img/research/o16_anc.png' | relative_url }}" alt="E1 and E2 astrophysical S-factors for carbon-12 alpha capture" loading="lazy">
+          <img src="{{ '/assets/img/research/o16_anc.png' | relative_url }}" alt="Comparison of ground-state asymptotic normalization coefficients for oxygen-16" loading="lazy">
         </a>
-        <figcaption>Kundalia and co-authors, Phys. Lett. B 869, 139836 (2025), Fig. 5</figcaption>
+        <figcaption>K. Kundalia <i>et al.</i>, <i>Phys. Lett. B</i> <strong>869</strong>, 139836 (2025), Fig. 5</figcaption>
       </figure>
       {% endif %}
       <h5><sup>16</sup>O ANC and the <sup>12</sup>C(&alpha;,&gamma;)<sup>16</sup>O Reaction</h5>
@@ -419,7 +424,7 @@ html[data-theme="dark"] {
         <a href="{{ '/assets/img/research/triple_alpha.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
           <img src="{{ '/assets/img/research/triple_alpha.png' | relative_url }}" alt="Temperature-dependent triple-alpha reaction rate" loading="lazy">
         </a>
-        <figcaption>R. Santra and Sk Mustak Ali, Phys. Lett. B 867, 139621 (2025)</figcaption>
+        <figcaption>R. Santra and Sk M. Ali, <i>Phys. Lett. B</i> <strong>867</strong>, 139621 (2025)</figcaption>
       </figure>
       {% endif %}
       <h5>Constraining the Triple-Alpha Reaction Rate</h5>
