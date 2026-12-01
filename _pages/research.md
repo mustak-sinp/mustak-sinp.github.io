@@ -41,7 +41,7 @@ nav_order: 2
   .research-row .research-thumb {
     min-height: 160px;
     position: relative;
-    background: #fff;
+    background: #0c1524;
     border-right: 1px solid var(--global-divider-color, #ddd);
   }
   .research-row .research-thumb img {
@@ -51,7 +51,7 @@ nav_order: 2
     height: 100%;
     box-sizing: border-box;
     object-fit: contain;
-    padding: 5px;
+    padding: 0;
   }
   .research-row .research-thumb.photo img {
     object-fit: cover;
@@ -110,7 +110,7 @@ nav_order: 2
 
   <a class="research-row" href="{{ '/research/nuclear-astrophysics/' | relative_url }}">
     <div class="research-thumb">
-      <img src="{{ '/assets/img/research_page/nuclear_astrophysics.jpg' | relative_url }}" alt="Scientific figure from nuclear astrophysics research" loading="lazy">
+      <img src="{{ '/assets/img/research_page/Nuclear_Astrophysics.png' | relative_url }}" alt="Illustration of stellar nuclear reactions and the Gamow window" loading="lazy">
     </div>
     <div class="research-copy">
       <h2>Nuclear Astrophysics</h2>
@@ -122,7 +122,7 @@ nav_order: 2
 
   <a class="research-row" href="{{ '/research/nuclear-structure/' | relative_url }}">
     <div class="research-thumb">
-      <img src="{{ '/assets/img/research_page/nuclear_structure.jpg' | relative_url }}" alt="Scientific figure from nuclear structure research" loading="lazy">
+      <img src="{{ '/assets/img/research_page/Nuclear_Structure.png' | relative_url }}" alt="Illustration of mirror nuclei and their excitation-energy levels" loading="lazy">
     </div>
     <div class="research-copy">
       <h2>Nuclear Structure</h2>
@@ -134,7 +134,7 @@ nav_order: 2
 
   <a class="research-row" href="{{ '/research/join-us/' | relative_url }}">
     <div class="research-thumb photo">
-      <img src="{{ '/assets/img/research_page/research_team.jpg' | relative_url }}" alt="Photograph from an Alumni Day scientific presentation" loading="lazy">
+      <img src="{{ '/assets/img/research_page/Research_Team.png' | relative_url }}" alt="Illustration based on a photograph of detector setup work" loading="lazy">
     </div>
     <div class="research-copy">
       <h2>Join Us</h2>
