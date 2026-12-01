@@ -3,8 +3,9 @@ layout: page
 title: gallery
 permalink: /gallery/
 description: Around the world with nuclear physics...
-nav: true
+nav: false
 nav_order: 8
+published: false
 ---
 
 {% assign gallery_files = site.static_files | where_exp: "file", "file.path contains 'assets/img/gallery/'" %}
