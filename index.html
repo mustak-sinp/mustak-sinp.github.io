@@ -86,32 +86,6 @@ html[data-theme="dark"] {
     color: var(--global-bg-color);
   }
 
-  /* Featured research achievement */
-  .featured-research {
-    border-left: 4px solid var(--global-theme-color);
-    background: var(--home-tint);
-    border-radius: 4px;
-    padding: 18px 22px;
-    margin: 24px 0;
-  }
-
-  .featured-label {
-    color: var(--global-theme-color);
-    font-size: 0.72rem;
-    font-weight: 600;
-    letter-spacing: 1.5px;
-    margin-bottom: 8px;
-  }
-
-  .featured-research h5 {
-    font-weight: 500;
-    margin-bottom: 8px;
-  }
-
-  .featured-research p {
-    margin-bottom: 8px;
-  }
-
   /* Horizontal section dividers */
   .home-section {
     clear: both;
@@ -144,11 +118,18 @@ html[data-theme="dark"] {
   /* Research highlight cards */
   .home-research-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 16px;
   }
 
+  .home-research-grid > .home-research-card {
+    grid-column: span 2;
+  }
+
   .home-research-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
     background: var(--global-card-bg-color);
     border: 1px solid var(--home-divider);
     border-radius: 6px;
@@ -160,10 +141,39 @@ html[data-theme="dark"] {
     border-color: var(--global-theme-color);
   }
 
-  .home-research-card i {
-    font-size: 1.6rem;
-    color: var(--global-theme-color);
-    margin-bottom: 14px;
+  .home-research-figure {
+    margin: 0 0 15px;
+    width: 100%;
+  }
+
+  .home-research-figure img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background: #ffffff;
+    border-radius: 4px;
+    padding: 8px;
+  }
+
+  .home-research-figure figcaption {
+    font-size: 0.72rem;
+    line-height: 1.35;
+    color: var(--global-text-color);
+    opacity: 0.8;
+    margin-top: 6px;
+  }
+
+  .home-research-card .research-card-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-top: auto;
+  }
+
+  .home-research-card .research-recognition {
+    font-size: 0.8rem;
   }
 
   .home-research-card h5 {
@@ -179,6 +189,8 @@ html[data-theme="dark"] {
 
   .home-research-card a {
     font-size: 0.82rem;
+    margin-top: auto;
+    align-self: flex-start;
   }
 
   /* Selected publications */
@@ -252,6 +264,10 @@ html[data-theme="dark"] {
       grid-template-columns: 1fr;
     }
 
+    .home-research-grid > .home-research-card {
+      grid-column: auto;
+    }
+
     .home-section-header h2 {
       font-size: 1.5rem;
     }
@@ -260,7 +276,7 @@ html[data-theme="dark"] {
       margin-top: 26px;
     }
   }
-</style> <div class="home-interests"> <div class="home-interests-label">Research interests</div> <div class="research-tags"> <span>Experimental Nuclear Astrophysics</span> <span>Nuclear Reactions</span> <span>Nuclear Structure</span> <span>R-matrix Analysis</span> <span>Radioactive Ion Beams</span> <span>Charged-Particle Spectroscopy</span> </div> </div> <div class="home-quick-links"> <a href="/research/">Research</a> <a href="/publications/">Publications</a> <a href="/opportunities/">Research Opportunities</a> <a href="/contact/">Contact</a> </div> <div class="featured-research"> <div class="featured-label">RESEARCH HIGHLIGHT</div> <h5>Tackling the cosmological lithium problem</h5> <p> Our experimental investigation of the cosmological lithium problem was featured among CERN's ten scientific highlights commemorating a decade of HIE-ISOLDE. </p> <a href="https://home.cern/hie-isolde-10-years-10-highlights/" target="_blank" rel="noopener noreferrer"> Read the CERN article → </a> </div> <section class="home-section"> <div class="home-section-header"> <h2>research highlights</h2> <a href="/research/">Research →</a> </div> <div class="home-research-grid"> <div class="home-research-card"> <i class="fa-solid fa-atom" aria-hidden="true"></i> <h5>Nuclear Astrophysics</h5> <p> Experimental investigations of nuclear reactions relevant to stellar evolution, nucleosynthesis and the early Universe. </p> <a href="https://doi.org/10.1103/PhysRevLett.128.252701" rel="external nofollow noopener" target="_blank"> Featured publication → </a> </div> <div class="home-research-card"> <i class="fa-solid fa-chart-line" aria-hidden="true"></i> <h5>Charge-Exchange Reactions</h5> <p> Probing nuclear structure, isovector excitations and weak interaction strengths through charge-exchange reactions. </p> <a href="https://doi.org/10.1103/48q9-fngt" rel="external nofollow noopener" target="_blank"> Featured publication → </a> </div> <div class="home-research-card"> <i class="fa-solid fa-flask" aria-hidden="true"></i> <h5>FRENA at SINP</h5> <p> Developing a dedicated experimental programme in low-energy charged-particle nuclear astrophysics. </p> <a href="/opportunities/"> Research opportunities → </a> </div> </div> </section> <section class="home-section"> <div class="home-section-header"> <h2>news</h2> <a href="/news/">View all news →</a> </div> <div class="news"> <div class="table-responsive" style="max-height: 60vw"> <table class="table table-sm table-borderless"> <tr> <th scope="row" style="width: 20%">Nov 29, 2026</th> <td> <a class="news-title" href="/news/announcement_4/">Invited talk at Bose Institute Alumni Day 2026</a> </td> </tr> <tr> <th scope="row" style="width: 20%">Oct 28, 2026</th> <td> I am inviting applications from <strong>two students</strong> interested in pursuing their <strong>BS-MS thesis in Nuclear Astrophysics</strong> at the Saha Institute of Nuclear Physics (SINP), Kolkata, during <strong>January–October 2027</strong>. Interested students may contact me for further details. See the <a href="https://www.saha.ac.in/web/sinp-recent-news?id=962&amp;news_id=341" rel="external nofollow noopener" target="_blank">official SINP announcement</a> for programme information. </td> </tr> <tr> <th scope="row" style="width: 20%">Jul 13, 2026</th> <td> <a class="news-title" href="/news/announcement_2/">Invited talk at SPaGCoNS 2026, IIT (ISM) Dhanbad</a> </td> </tr> </table> </div> </div> </section> <section class="home-section"> <div class="home-section-header"> <h2>selected publications</h2> <a href="/publications/"> All publications → </a> </div> <div class="publications"> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">PRC</abbr> </div> <div id="Ali2025Isovector" class="col-sm-8"> <div class="title">Extraction of the non-spin- and spin-transfer isovector responses via the <sup>12</sup>C(<sup>10</sup>Be,<sup>10</sup>B+γ)<sup>12</sup>B reaction</div> <div class="author"> <em>Sk M. Ali</em>, C. Maher, R. G. T. Zegers, M. Scott, D. Bazin, M. Bowry, B. A. Brown, C. M. Campbell, A. Gade, S. Galès, U. Garg, M. N. Harakeh, E. Kwan, C. Langer, C. Loelius, C. Morse, S. Noji, T. Redpath, H. Sakai, M. Sasano, C. Sullivan, and D. Weisshaar </div> <div class="periodical"> <em>Phys. Rev. C</em>, 2025 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1103/48q9-fngt" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">PLB</abbr> </div> <div id="Santra20253Alpha" class="col-sm-8"> <div class="title">New limits on the 3α reaction rate from <i>R</i>-matrix modeling</div> <div class="author"> Rajkumar Santra and <em>Sk Mustak Ali</em> </div> <div class="periodical"> <em>Phys. Lett. B</em>, 2025 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1016/j.physletb.2025.139621" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">PLB</abbr> </div> <div id="Ali2024He3" class="col-sm-8"> <div class="title">Study of the <sup>7</sup>Be(d,<sup>3</sup>He)<sup>6</sup>Li<sup>*</sup> reaction at 5 MeV/u</div> <div class="author"> <em>Sk M. Ali</em>, D. Gupta, K. Kundalia, S. Maity, Swapan K. Saha, O. Tengblad, J. D. Ovejas, A. Perea, I. Martel, J. Cederkall, J. Park, and A. M. Moro </div> <div class="periodical"> <em>Phys. Lett. B</em>, 2024 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1016/j.physletb.2024.138673" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">PRL</abbr> </div> <div id="Ali2022CLiP" class="col-sm-8"> <div class="title">Resonance Excitations in <sup>7</sup>Be(d,p)<sup>8</sup>Be<sup>*</sup> to Address the Cosmological Lithium Problem</div> <div class="author"> <em>Sk M. Ali</em>, D. Gupta, K. Kundalia, Swapan K. Saha, O. Tengblad, J. D. Ovejas, A. Perea, I. Martel, J. Cederkall, J. Park, and S. Szwec </div> <div class="periodical"> <em>Phys. Rev. Lett.</em>, 2022 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1103/PhysRevLett.128.252701" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> </div> </div> </div> </li> </ol> </div> </section> <section class="home-section home-connect"> <h2>connect with me</h2> <div class="social"> <div class="contact-icons"> <a href="mailto:mustak.ali@saha.ac.in" title="Email"><i class="fa-solid fa-envelope"></i></a> <a href="https://orcid.org/0000-0002-1018-5307" title="Orcid id" rel="external nofollow noopener" target="_blank"><i class="ai ai-orcid"></i></a> <a href="https://www.researchgate.net/profile/Sk-Mustak-Ali/" title="Research gate profile" rel="external nofollow noopener" target="_blank"><i class="ai ai-researchgate"></i></a> <a href="https://scholar.google.com/citations?user=VN8HtMgAAAAJ" title="Scholar userid" rel="external nofollow noopener" target="_blank"><i class="ai ai-google-scholar"></i></a> <a href="https://www.linkedin.com/in/sk-mustak-ali" title="Linkedin username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-linkedin"></i></a> </div> <div class="contact-note">Email is the best way to reach me. </div> </div> </section> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Sk Mustak Ali. Last updated: December 01, 2026. </div> </footer> <script>
+</style> <div class="home-interests"> <div class="home-interests-label">Research interests</div> <div class="research-tags"> <span>Experimental Nuclear Astrophysics</span> <span>Nuclear Reactions</span> <span>Nuclear Structure</span> <span>R-matrix Analysis</span> <span>Radioactive Ion Beams</span> <span>Charged-Particle Spectroscopy</span> </div> </div> <div class="home-quick-links"> <a href="/research/">Research</a> <a href="/publications/">Publications</a> <a href="/opportunities/">Research Opportunities</a> <a href="/contact/">Contact</a> </div> <section class="home-section"> <div class="home-section-header"> <h2>research highlights</h2> <a href="/research/">Research →</a> </div> <div class="home-research-grid"> <div class="home-research-card"> <h5>The Cosmological Lithium Problem</h5> <p> Experimental studies of <sup>7</sup>Be-induced reactions to assess whether nuclear processes can explain the discrepancy between predicted and observed primordial lithium abundances. </p> <div class="research-card-links"> <a href="https://doi.org/10.1103/PhysRevLett.128.252701" rel="external nofollow noopener" target="_blank">Featured publication →</a> <a class="research-recognition" href="https://home.cern/hie-isolde-10-years-10-highlights/" target="_blank" rel="noopener noreferrer"> Featured among CERN's ten HIE-ISOLDE scientific highlights → </a> </div> </div> <div class="home-research-card"> <h5>Probing Isovector Giant Resonances</h5> <p> Using charge-exchange reactions to probe spin-transfer and non-spin-transfer isovector excitations and investigate the collective response of atomic nuclei. </p> <div class="research-card-links"> <a href="https://doi.org/10.1103/48q9-fngt" rel="external nofollow noopener" target="_blank">Featured publication →</a> </div> </div> <div class="home-research-card"> <h5>Exclusive Breakup of <sup>7</sup>Be</h5> <p> First exclusive measurement of the breakup of the weakly bound, proton-rich radioactive nucleus <sup>7</sup>Be on <sup>12</sup>C at 5 MeV/u, exploring its breakup dynamics. </p> <div class="research-card-links"> <a href="https://doi.org/10.1016/j.physletb.2026.141192" rel="external nofollow noopener" target="_blank">Featured publication →</a> </div> </div> <div class="home-research-card"> <h5> <sup>7</sup>Li(p,α)α and Stellar Nucleosynthesis</h5> <p> Direct measurement of the <sup>7</sup>Li(p,α)<sup>4</sup>He reaction at astrophysical energies to constrain lithium destruction rates in stars. </p> <div class="research-card-links"> <a href="https://doi.org/10.1103/hlq9-7fyd" rel="external nofollow noopener" target="_blank">Featured publication →</a> </div> </div> <div class="home-research-card"> <h5> <sup>16</sup>O ANC and the <sup>12</sup>C(α,γ)<sup>16</sup>O Reaction</h5> <p> Determining asymptotic normalization coefficients of <sup>16</sup>O states through α-transfer reactions to constrain the helium-burning reaction that shapes the stellar carbon-to-oxygen ratio. </p> <div class="research-card-links"> <a href="https://doi.org/10.1016/j.physletb.2025.139836" rel="external nofollow noopener" target="_blank">Featured publication →</a> </div> </div> <div class="home-research-card"> <h5>Constraining the Triple-Alpha Reaction Rate</h5> <p> Using <i>R</i>-matrix modeling of α+α scattering and <sup>8</sup>Be(α,γ)<sup>12</sup>C capture to establish new limits on the triple-alpha reaction rate that governs carbon production during stellar helium burning. </p> <div class="research-card-links"> <a href="https://doi.org/10.1016/j.physletb.2025.139621" rel="external nofollow noopener" target="_blank">Featured publication →</a> </div> </div> </div> </section> <section class="home-section"> <div class="home-section-header"> <h2>news</h2> <a href="/news/">View all news →</a> </div> <div class="news"> <div class="table-responsive" style="max-height: 60vw"> <table class="table table-sm table-borderless"> <tr> <th scope="row" style="width: 20%">Nov 29, 2026</th> <td> <a class="news-title" href="/news/announcement_4/">Invited talk at Bose Institute Alumni Day 2026</a> </td> </tr> <tr> <th scope="row" style="width: 20%">Oct 28, 2026</th> <td> I am inviting applications from <strong>two students</strong> interested in pursuing their <strong>BS-MS thesis in Nuclear Astrophysics</strong> at the Saha Institute of Nuclear Physics (SINP), Kolkata, during <strong>January–October 2027</strong>. Interested students may contact me for further details. See the <a href="https://www.saha.ac.in/web/sinp-recent-news?id=962&amp;news_id=341" rel="external nofollow noopener" target="_blank">official SINP announcement</a> for programme information. </td> </tr> <tr> <th scope="row" style="width: 20%">Jul 13, 2026</th> <td> <a class="news-title" href="/news/announcement_2/">Invited talk at SPaGCoNS 2026, IIT (ISM) Dhanbad</a> </td> </tr> </table> </div> </div> </section> <section class="home-section"> <div class="home-section-header"> <h2>selected publications</h2> <a href="/publications/"> All publications → </a> </div> <div class="publications"> <ol class="bibliography"> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">PRC</abbr> </div> <div id="Ali2025Isovector" class="col-sm-8"> <div class="title">Extraction of the non-spin- and spin-transfer isovector responses via the <sup>12</sup>C(<sup>10</sup>Be,<sup>10</sup>B+γ)<sup>12</sup>B reaction</div> <div class="author"> <em>Sk M. Ali</em>, C. Maher, R. G. T. Zegers, M. Scott, D. Bazin, M. Bowry, B. A. Brown, C. M. Campbell, A. Gade, S. Galès, U. Garg, M. N. Harakeh, E. Kwan, C. Langer, C. Loelius, C. Morse, S. Noji, T. Redpath, H. Sakai, M. Sasano, C. Sullivan, and D. Weisshaar </div> <div class="periodical"> <em>Phys. Rev. C</em>, 2025 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1103/48q9-fngt" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">PLB</abbr> </div> <div id="Santra20253Alpha" class="col-sm-8"> <div class="title">New limits on the 3α reaction rate from <i>R</i>-matrix modeling</div> <div class="author"> Rajkumar Santra and <em>Sk Mustak Ali</em> </div> <div class="periodical"> <em>Phys. Lett. B</em>, 2025 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1016/j.physletb.2025.139621" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">PLB</abbr> </div> <div id="Ali2024He3" class="col-sm-8"> <div class="title">Study of the <sup>7</sup>Be(d,<sup>3</sup>He)<sup>6</sup>Li<sup>*</sup> reaction at 5 MeV/u</div> <div class="author"> <em>Sk M. Ali</em>, D. Gupta, K. Kundalia, S. Maity, Swapan K. Saha, O. Tengblad, J. D. Ovejas, A. Perea, I. Martel, J. Cederkall, J. Park, and A. M. Moro </div> <div class="periodical"> <em>Phys. Lett. B</em>, 2024 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1016/j.physletb.2024.138673" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> </div> </div> </div> </li> <li> <div class="row"> <div class="col col-sm-2 abbr"> <abbr class="badge rounded w-100">PRL</abbr> </div> <div id="Ali2022CLiP" class="col-sm-8"> <div class="title">Resonance Excitations in <sup>7</sup>Be(d,p)<sup>8</sup>Be<sup>*</sup> to Address the Cosmological Lithium Problem</div> <div class="author"> <em>Sk M. Ali</em>, D. Gupta, K. Kundalia, Swapan K. Saha, O. Tengblad, J. D. Ovejas, A. Perea, I. Martel, J. Cederkall, J. Park, and S. Szwec </div> <div class="periodical"> <em>Phys. Rev. Lett.</em>, 2022 </div> <div class="periodical"> </div> <div class="links"> <a href="https://doi.org/10.1103/PhysRevLett.128.252701" class="btn btn-sm z-depth-0" role="button" rel="external nofollow noopener" target="_blank">DOI</a> </div> </div> </div> </li> </ol> </div> </section> <section class="home-section home-connect"> <h2>connect with me</h2> <div class="social"> <div class="contact-icons"> <a href="mailto:mustak.ali@saha.ac.in" title="Email"><i class="fa-solid fa-envelope"></i></a> <a href="https://orcid.org/0000-0002-1018-5307" title="Orcid id" rel="external nofollow noopener" target="_blank"><i class="ai ai-orcid"></i></a> <a href="https://www.researchgate.net/profile/Sk-Mustak-Ali/" title="Research gate profile" rel="external nofollow noopener" target="_blank"><i class="ai ai-researchgate"></i></a> <a href="https://scholar.google.com/citations?user=VN8HtMgAAAAJ" title="Scholar userid" rel="external nofollow noopener" target="_blank"><i class="ai ai-google-scholar"></i></a> <a href="https://www.linkedin.com/in/sk-mustak-ali" title="Linkedin username" rel="external nofollow noopener" target="_blank"><i class="fa-brands fa-linkedin"></i></a> </div> <div class="contact-note">Email is the best way to reach me. </div> </div> </section> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Sk Mustak Ali. Last updated: December 01, 2026. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
