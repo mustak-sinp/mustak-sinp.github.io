@@ -44,6 +44,9 @@ nav_order: 2
     background: #0c1524;
     border-right: 1px solid var(--global-divider-color, #ddd);
   }
+  .research-landing-rows .research-row:first-child .research-thumb {
+    background: #ffffff;
+  }
   .research-row .research-thumb img {
     position: absolute;
     inset: 0;
