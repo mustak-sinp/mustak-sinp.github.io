@@ -40,8 +40,8 @@ Feel free to browse my [research](/research/) interests, [publications](/publica
 
 <style>
   :root {
-    --global-theme-color: #145da0;
-    --global-hover-color: #145da0;
+    --global-theme-color: #b509ac;
+    --global-hover-color: #b509ac;
     --home-divider: #d0d0d0;
     --home-tint: #f4f8fc;
   }
