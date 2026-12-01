@@ -40,18 +40,18 @@ Feel free to browse my [research](/research/) interests, [publications](/publica
 
 <style>
   :root {
-    --global-theme-color: #b509ac;
-    --global-hover-color: #b509ac;
-    --home-divider: #d0d0d0;
-    --home-tint: #f4f8fc;
-  }
+  --global-theme-color: #145da0;
+  --global-hover-color: #145da0;
+  --home-divider: #d0d0d0;
+  --home-tint: #f4f8fc;
+}
 
-  html[data-theme="dark"] {
-    --global-theme-color: #79b8ed;
-    --global-hover-color: #79b8ed;
-    --home-divider: #444444;
-    --home-tint: #242e38;
-  }
+html[data-theme="dark"] {
+  --global-theme-color: #79b8ed;
+  --global-hover-color: #79b8ed;
+  --home-divider: #444444;
+  --home-tint: #242e38;
+}
 
   /* Research interests */
   .home-interests {
