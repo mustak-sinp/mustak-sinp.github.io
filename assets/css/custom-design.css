@@ -430,7 +430,7 @@ html[data-theme="dark"] .post article .publications .links a.btn {
 .design-contact-panel + .row iframe { display: block; width: 100%; max-width: 100%; border-radius: 8px; }
 /* Use the theme's existing nav toggle JS, but collapse at the actual width
    required by the eight links + brand + controls rather than at 576px. */
-@media (max-width: 959.98px) {
+@media (max-width: 1023.98px) {
   #navbar.navbar > .container { flex-wrap: wrap; }
   #navbar .navbar-toggler-main { display: block !important; margin-left: auto; }
   #navbar #navbarNav.navbar-collapse-main {
@@ -444,4 +444,19 @@ html[data-theme="dark"] .post article .publications .links a.btn {
   #navbar .navbar-menu-list > .nav-item > a.nav-link { padding: 8px 12px; white-space: normal; }
   #navbar .navbar-menu-list > .toggle-container { padding: 6px 12px; }
   #navbar #search-toggle { text-align: left; width: 100%; }
+}
+
+/* Tablet/mobile: the theme's important layered flex rule can override display.
+   Collapse geometry as well as display to keep hidden links inaccessible. */
+@media (max-width: 1023.98px) {
+  #navbar #navbarNav.navbar-collapse-main:not(.show) {
+    visibility: hidden;
+    height: 0;
+    max-height: 0;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+  }
+  #navbar #navbarNav.navbar-collapse-main.show { visibility: visible; }
 }
