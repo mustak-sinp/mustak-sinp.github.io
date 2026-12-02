@@ -346,3 +346,102 @@ html[data-theme="dark"] {
 .post article:has(> #useful-nuclear-physics-links) > h2 + ul > li > a {
   color: var(--design-accent);
 }
+
+/* Phase 3: finish profile, contact, recruitment and responsive navigation. */
+:root {
+  --design-link-text: #a30b9a;
+  --design-secondary-text: #55515a;
+}
+html[data-theme="dark"] {
+  --design-link-text: #75d2e8;
+  --design-secondary-text: #c1c7cb;
+}
+/* Accent color remains unchanged for borders/active indicators. Use a more
+   legible foreground on the tinted surfaces in both color schemes. */
+#navbar .navbar-menu-list > .nav-item.active > a.nav-link,
+#navbar .navbar-menu-list > .nav-item > a.nav-link[aria-current="page"],
+.post article .pub-tabs > .pub-tab.active,
+.post article .pub-tabs > .pub-tab[aria-selected="true"],
+.post article .conf-list > li > .conf-date,
+.post article > .news table th,
+.post article .conf-list > li > strong > a,
+.post article > .news table td a,
+.post article:has(> #useful-nuclear-physics-links) > h2 + ul > li > a {
+  color: var(--design-link-text);
+}
+.post article .conf-list > li > .conf-venue { color: var(--design-secondary-text); }
+html[data-theme="dark"] .home-research-card a,
+html[data-theme="dark"] .home-section-header a,
+html[data-theme="dark"] .research-row a,
+html[data-theme="dark"] .profile-hero p a,
+html[data-theme="dark"] .profile-hero .research-tags span,
+html[data-theme="dark"] .profile-hero .home-quick-links a:not(:hover),
+html[data-theme="dark"] .post article .publications .links a.btn {
+  color: var(--design-link-text);
+}
+/* Profile contains existing header, picture, biography, tags and quick links.
+   Keep theme float behavior on larger screens and stack on small screens. */
+.post article > .profile-hero {
+  padding: clamp(20px, 3vw, 34px);
+  margin: 0 0 28px;
+  background: linear-gradient(180deg, var(--design-card-top), var(--design-card-bottom));
+  background: linear-gradient(180deg, color-mix(in srgb, var(--design-active) 38%, var(--design-card-top)), var(--design-card-top) 45%, var(--design-card-bottom));
+  box-shadow: var(--design-card-shadow);
+}
+.post article > .profile-hero > .post-header { margin-bottom: 18px; }
+.profile-hero .profile { margin-bottom: 12px; }
+.profile-hero .profile .more-info { color: var(--design-secondary-text); }
+.profile-hero .profile figure img { box-shadow: 0 5px 16px rgba(0,0,0,.14); }
+.profile-hero .home-interests { padding-top: 14px; margin-bottom: 18px; }
+.profile-hero .home-quick-links { margin: 16px 0 0; }
+.profile-hero .home-quick-links a { box-shadow: 0 2px 3px #0000000e; }
+.profile-hero + .clearfix > .home-section:first-child { margin-top: 30px; }
+@media (max-width: 650px) {
+  .post article > .profile-hero { padding: 20px 16px; border-radius: 13px; }
+  .profile-hero > .profile.float-right { float: none !important; width: min(100%, 250px); margin: 0 auto 22px; }
+  .profile-hero .home-quick-links { gap: 8px; }
+  .profile-hero .home-quick-links a { padding: 7px 10px; }
+}
+/* Contact and Opportunities — no change to wording or external links. */
+.post article > .design-contact-panel,
+.post article > .design-opportunity-panel {
+  position: relative;
+  padding: clamp(20px, 3vw, 28px);
+  margin: 24px 0;
+  border: 1px solid var(--design-edge);
+  border-radius: 12px;
+  background: linear-gradient(165deg,var(--design-card-top),var(--design-card-bottom));
+  box-shadow: var(--design-card-shadow);
+  overflow-wrap: anywhere;
+}
+.post article > .design-opportunity-panel { border-left: 3px solid var(--design-accent); }
+.design-contact-panel p:last-child, .design-opportunity-panel p:last-child { margin-bottom: 0; }
+.design-contact-panel p:first-child > strong { font-size: 1.2rem; }
+.design-contact-panel a, .design-opportunity-panel a { color: var(--design-link-text); }
+.post article > .design-contact-panel + .row {
+  margin: 24px 0 30px !important;
+  padding: 10px;
+  border: 1px solid var(--design-edge);
+  border-radius: 12px;
+  background: var(--design-surface);
+  box-shadow: var(--design-panel-shadow);
+}
+.design-contact-panel + .row > .col-sm { padding: 0; min-width: 0; }
+.design-contact-panel + .row iframe { display: block; width: 100%; max-width: 100%; border-radius: 8px; }
+/* Use the theme's existing nav toggle JS, but collapse at the actual width
+   required by the eight links + brand + controls rather than at 576px. */
+@media (max-width: 959.98px) {
+  #navbar.navbar > .container { flex-wrap: wrap; }
+  #navbar .navbar-toggler-main { display: block !important; margin-left: auto; }
+  #navbar #navbarNav.navbar-collapse-main {
+    display: none !important;
+    flex: 0 0 100%; width: 100%; max-width: 100%; min-width: 0;
+    text-align: left; padding: 6px 0 10px;
+    max-height: calc(100dvh - 65px); overflow-y: auto;
+  }
+  #navbar #navbarNav.navbar-collapse-main.show { display: block !important; }
+  #navbar .navbar-menu-list { flex-direction: column; align-items: stretch; width: 100%; margin: 0; gap: 2px; }
+  #navbar .navbar-menu-list > .nav-item > a.nav-link { padding: 8px 12px; white-space: normal; }
+  #navbar .navbar-menu-list > .toggle-container { padding: 6px 12px; }
+  #navbar #search-toggle { text-align: left; width: 100%; }
+}
