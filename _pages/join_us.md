@@ -70,6 +70,9 @@ nav: false
 
 </style>
 
+<div class="join-us-page">
+<a class="ju-back" href="{{ '/research/' | relative_url }}">← All research areas</a>
+<section class="ju-hero" aria-labelledby="ju-intro-heading">
 <div class="ju-intro">
   <h2 id="ju-intro-heading">Explore the physics of nuclei and the cosmos</h2>
 
@@ -77,7 +80,7 @@ nav: false
   evolve, or how exotic atomic nuclei behave?</p>
 
   <p>Our research group at the Saha Institute of Nuclear Physics (SINP) 
-  seeks to address some of the fundamental questions in nature: the 
+  seeks to address some of the fundamental questions about nature: the 
   origin and evolution of the chemical elements from the Big Bang to 
   the present day, the nuclear processes that power stars and govern 
   their evolution and death, and the behaviour of matter under the 
@@ -87,7 +90,7 @@ nav: false
   alpha clustering.</p>
 
   <p>To explore these questions, we perform nuclear physics experiments 
-  at national and international accelerator facilities. The data analysis of these experiments involve computational techniques and nuclear reaction modelling.</p>
+  at national and international accelerator facilities. We analyse the experimental data using computational techniques and nuclear reaction modelling.</p>
 
   <p>I welcome motivated and curious students who wish to explore these 
   fascinating questions and develop their research careers in 
