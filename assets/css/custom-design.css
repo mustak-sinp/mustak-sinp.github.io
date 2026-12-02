@@ -460,3 +460,23 @@ html[data-theme="dark"] .post article .publications .links a.btn {
   }
   #navbar #navbarNav.navbar-collapse-main.show { visibility: visible; }
 }
+/* Refined publication year headings and separators */
+.post article .publications h2.bibliography {
+  color: #777777;
+  font-weight: 400;
+  border-top: none;
+  border-bottom: 1px solid var(--design-edge);
+  padding: 0 0 8px;
+  margin: 30px 0 4px;
+}
+
+/* Muted year headings in dark mode */
+html[data-theme="dark"] .post article .publications h2.bibliography {
+  color: #929292;
+}
+
+/* Remove excessive publication separators */
+.post article .pub-panel ol.bibliography > li {
+  border-bottom: none;
+  padding: 14px 0;
+}
