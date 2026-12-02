@@ -85,17 +85,29 @@ nav: false
 @media(max-width:480px) { .join-us-page .ju-hero-media { padding:0 14px 14px; } }
 
 
-/* Full-width FRIB photographs; compact portrait-oriented Texas A&M card. */
-.join-us-page .ju-frib-card .ju-photo-pair img { aspect-ratio: 4/3; object-fit: contain; }
-.join-us-page .ju-frib-card .ju-photo-pair { gap: 12px; }
-.join-us-page .ju-texas-card { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); align-items: center; gap: 24px; }
-.join-us-page .ju-texas-card .ju-photo { margin: 0; grid-column:1; grid-row:1; }
-.join-us-page .ju-texas-copy { grid-column:2; grid-row:1; }
-.join-us-page .ju-texas-card .ju-photo img { aspect-ratio: auto; height: auto; max-height: 275px; object-fit: contain; }
-@media (max-width: 650px) {
-  .join-us-page .ju-texas-card { grid-template-columns: minmax(0, 1fr); gap: 14px; }
-  .join-us-page .ju-texas-card .ju-photo { width: 100%; max-width: 240px; justify-self: center; grid-column:auto; grid-row:auto; }
-  .join-us-page .ju-texas-copy { grid-column:auto; grid-row:auto; }
+/* Uniform facility image tiles. Crop photographs, preserve scientific plots. */
+.join-us-page .ju-facility-card .ju-photo img {
+  display:block; width:100%; height:auto; aspect-ratio:4/3;
+  object-fit:cover; object-position:center;
+}
+.join-us-page .ju-facility-card .ju-photo-pair,
+.join-us-page .ju-facility-gallery {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px; align-items:start;
+}
+.join-us-page .ju-facility-gallery.ju-three {
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+.join-us-page .ju-facility-gallery .ju-photo {margin:0; min-width:0;}
+.join-us-page .ju-facility-card .ju-photo.ju-scientific img {
+  object-fit:contain; background:#fff;
+}
+.join-us-page .ju-facility-card .ju-photo.ju-portrait img {object-position:center 28%;}
+.join-us-page .ju-facility-caption {font-size:.76rem; color:var(--ju-muted); margin:8px 0 12px; line-height:1.45;}
+@media(max-width:650px) {
+  .join-us-page .ju-facility-card .ju-photo-pair,
+  .join-us-page .ju-facility-gallery,
+  .join-us-page .ju-facility-gallery.ju-three {grid-template-columns:minmax(0,1fr);}
 }
 
 </style>
@@ -105,10 +117,8 @@ nav: false
 <section class="ju-hero" aria-labelledby="ju-intro-heading">
 <div class="ju-intro">
   <h2 id="ju-intro-heading">Explore the physics of nuclei and the cosmos</h2>
-
   <p>Are you curious about how the elements were formed, how stars 
   evolve, or how exotic atomic nuclei behave?</p>
-
   <p>Our research group at the Saha Institute of Nuclear Physics (SINP) 
   seeks to address some of the fundamental questions about nature: the 
   origin and evolution of the chemical elements from the Big Bang to 
@@ -118,10 +128,8 @@ nav: false
   environments. We also investigate the structure and reaction dynamics 
   of atomic nuclei, with particular interest in weakly bound nuclei and their
   clustering properties.</p>
-
   <p>To explore these questions, we perform nuclear physics experiments 
   at national and international accelerator facilities. We analyse the experimental data using computational techniques and nuclear reaction modelling.</p>
-
   <p>I welcome motivated and curious students who wish to explore these 
   fascinating questions and develop their research careers in 
   experimental nuclear physics and nuclear astrophysics.</p>
@@ -148,7 +156,7 @@ nav: false
 </div></section>
 <section class="ju-section" id="facilities"><h2>Research facilities and experience</h2><p class="ju-lead">Our developing research programme in Kolkata builds on experience at accelerator laboratories in India, Europe and the United States.</p>
 <div class="ju-facility-group"><h3>Research programme in India</h3><div class="ju-facility-grid"><div class="ju-card ju-facility-card"><h4>FRENA, SINP</h4><p class="ju-location">Kolkata, India</p><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/frena.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Panoramic view of the accelerator hall"><figcaption>FRENA accelerator hall.</figcaption></figure><p>Developing a low-energy charged-particle nuclear astrophysics research programme.</p></div><div class="ju-card ju-facility-card"><h4>VECC</h4><p class="ju-location">Kolkata, India</p><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/vecc_scc.jpeg' | relative_url }}" loading="lazy" decoding="async" alt="Metal scattering chamber and beamline equipment"><figcaption>Experimental station at Superconducting cyclotron, VECC.</figcaption></figure><p>Planned heavy-ion reaction studies and nuclear structure experiments.</p></div></div></div>
-<div class="ju-facility-group"><h3>International research experience</h3><div class="ju-facility-grid"><div class="ju-card ju-facility-card ju-wide"><h4>ISOLDE, CERN</h4><p class="ju-location">Switzerland</p><div class="ju-photo-pair"><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/isolde.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Experimental hall with radioactive-ion beamline equipment"><figcaption>ISOLDE experimental hall.</figcaption></figure><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/cern.png' | relative_url }}" loading="lazy" decoding="async" alt="Illuminated Globe of Science and Innovation at night"><figcaption>CERN Globe.</figcaption></figure></div><p>Research with radioactive-ion beams at CERN.</p></div><div class="ju-card ju-facility-card ju-wide ju-frib-card"><h4>FRIB, Michigan State University</h4><p class="ju-location">USA</p><figure class="ju-photo ju-contain"><div class="ju-photo-pair"><img src="{{ '/assets/img/join_us/frib.jpg' | relative_url }}" loading="lazy" decoding="async" alt="S800 magnetic spectrometer at FRIB"><img src="{{ '/assets/img/join_us/frib_gretina.jpeg' | relative_url }}" loading="lazy" decoding="async" alt="Experimental detector assembly and beamline at FRIB"></div><figcaption>S800 magnetic spectrometer and GRETINA at FRIB.</figcaption></figure><p>Research involving charge-exchange reactions and rare isotope beams.</p></div><div class="ju-card ju-facility-card ju-wide ju-texas-card"><div class="ju-texas-copy"><h4>Cyclotron Institute, Texas A&amp;M University</h4><p class="ju-location">USA</p><p>Cyclotron Institute, Texas A&M University.</p></div><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/texas.jpeg' | relative_url }}" loading="lazy" decoding="async" alt="Photograph outside the Cyclotron Institute next to the building sign"><figcaption>Outside the Cyclotron Institute.</figcaption></figure></div></div></div>
+<div class="ju-facility-group"><h3>International research experience</h3><div class="ju-facility-grid"><div class="ju-card ju-facility-card ju-wide"><h4>ISOLDE, CERN</h4><p class="ju-location">Switzerland</p><div class="ju-photo-pair"><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/isolde.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Experimental hall with radioactive-ion beamline equipment"><figcaption>ISOLDE experimental hall.</figcaption></figure><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/cern.png' | relative_url }}" loading="lazy" decoding="async" alt="Illuminated Globe of Science and Innovation at night"><figcaption>CERN Globe.</figcaption></figure></div><p>Research with radioactive-ion beams at CERN.</p></div><div class="ju-card ju-facility-card ju-wide ju-frib-card"><h4>FRIB, Michigan State University</h4><p class="ju-location">USA</p><div class="ju-facility-gallery"><figure class="ju-photo"><img src="{{ '/assets/img/join_us/frib.jpg' | relative_url }}" loading="lazy" decoding="async" alt="S800 magnetic spectrometer at FRIB"></figure><figure class="ju-photo"><img src="{{ '/assets/img/join_us/frib_gretina.jpeg' | relative_url }}" loading="lazy" decoding="async" alt="GRETINA detector assembly and beamline at FRIB"></figure></div><p class="ju-facility-caption">S800 magnetic spectrometer and GRETINA at FRIB.</p><p>Research involving charge-exchange reactions and rare isotope beams.</p></div><div class="ju-card ju-facility-card ju-wide ju-texas-card"><h4>Cyclotron Institute, Texas A&amp;M University</h4><p class="ju-location">USA</p><div class="ju-facility-gallery ju-three"><figure class="ju-photo ju-portrait"><img src="{{ '/assets/img/join_us/texas.jpeg' | relative_url }}" loading="lazy" decoding="async" alt="Photograph outside the Cyclotron Institute next to the building sign"><figcaption>Outside the Cyclotron Institute.</figcaption></figure><figure class="ju-photo ju-scientific"><img src="{{ '/assets/img/join_us/TAMU_gamma.png' | relative_url }}" loading="lazy" decoding="async" alt="Gamma-ray spectroscopy at Texas A&amp;M University"><figcaption>Gamma-ray spectroscopy.</figcaption></figure><figure class="ju-photo"><img src="{{ '/assets/img/join_us/TAMU_Tebat.png' | relative_url }}" loading="lazy" decoding="async" alt="TEBAT setup at Texas A&amp;M University"><figcaption>TEBAT setup.</figcaption></figure></div><p style="margin-top:12px;">Cyclotron Institute, Texas A&amp;M University.</p></div></div></div>
 </section>
 <section class="ju-section" id="how-to-join"><div class="ju-cta"><h2>Who are we looking for?</h2><p>I welcome students who are enthusiastic about physics, curious about nature and willing to learn. Prior experience in nuclear physics experiments is not essential, a strong foundation in physics and an interest in experimental or computational research are valuable starting points.</p><p>If you are interested in pursuing a Ph.D. or a student research project, please get in touch to discuss your interests and possible projects. Formal admissions and eligibility follow the applicable SINP procedures.</p><div class="ju-actions"><a class="ju-action primary" href="{{ '/opportunities/' | relative_url }}">Explore research opportunities →</a><a class="ju-action" href="{{ '/contact/' | relative_url }}">Contact me</a></div></div></section>
 </div>
