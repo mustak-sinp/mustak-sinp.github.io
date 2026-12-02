@@ -125,3 +125,224 @@ body .research-landing-rows { gap: 20px; }
   .home-research-grid > .home-research-card:hover,
   .research-landing-rows > a.research-row:hover { transform: none; }
 }
+
+/* Phase 2: match the approved design using the actual Jekyll markup.
+   Preserve existing text, publication filtering, links and page layouts. */
+:root {
+  --design-panel-shadow: 0 2px 0 var(--design-card-base), 0 5px 14px rgba(40,25,45,.07);
+}
+html[data-theme="dark"] {
+  --design-panel-shadow: 0 2px 0 var(--design-card-base), 0 5px 14px #0005;
+}
+/* Publications: lifted category control, filter, year rules and DOI links.
+   Keep bibliography entries lightweight for long author lists. */
+.post article .pub-tabs {
+  padding: 7px;
+  gap: 7px;
+  background: var(--design-nav-bg);
+  border: 1px solid var(--design-edge);
+  border-radius: 10px;
+  box-shadow: var(--design-panel-shadow);
+}
+.post article .pub-tabs > .pub-tab {
+  margin: 0;
+  padding: 9px 14px;
+  border: 1px solid var(--design-edge);
+  border-radius: 7px;
+  background: var(--design-surface);
+  box-shadow: 0 2px 3px #00000008;
+  transition: background-color .15s, color .15s;
+}
+.post article .pub-tabs > .pub-tab:hover { background: var(--design-hover); }
+.post article .pub-tabs > .pub-tab.active,
+.post article .pub-tabs > .pub-tab[aria-selected="true"] {
+  color: var(--design-accent);
+  background: var(--design-active);
+  box-shadow: 0 2px 4px #00000012, inset 0 -2px var(--design-accent);
+  font-weight: 600;
+}
+.post article #bibsearch {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border: 1px solid var(--design-edge);
+  border-radius: 8px;
+  background: var(--design-surface);
+  color: var(--global-text-color);
+  box-shadow: inset 0 1px 4px #00000008, 0 2px 4px #00000008;
+}
+.post article #bibsearch:focus { outline: 2px solid var(--design-accent); outline-offset: 2px; }
+.post article .publications h2.bibliography {
+  border-bottom: 1px solid var(--design-edge);
+  color: var(--global-text-color);
+  font-weight: 500;
+  padding: 0 0 10px;
+  margin: 28px 0 0;
+}
+.post article .pub-panel ol.bibliography > li {
+  padding: 16px 0;
+  margin: 0;
+  border-bottom: 1px solid var(--design-edge);
+}
+.post article .publications .links a.btn {
+  border: 1px solid var(--design-accent);
+  border-radius: 6px;
+  color: var(--design-accent);
+  background: var(--design-surface);
+  box-shadow: 0 2px 3px #00000010;
+}
+.post article .publications .links a.btn:hover {
+  background: var(--design-active);
+  color: var(--design-accent);
+}
+/* Conferences: date-first timeline using the existing list and all entries. */
+.post article .conf-list {
+  list-style: none;
+  border-left: 2px solid var(--design-edge);
+  margin: 26px 0 28px 10px;
+  padding-left: 25px;
+}
+.post article .conf-list > li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 18px 20px;
+  margin-bottom: 18px;
+  border: 1px solid var(--design-edge);
+  border-radius: 12px;
+  background: linear-gradient(165deg,var(--design-card-top),var(--design-card-bottom));
+  box-shadow: var(--design-panel-shadow);
+  overflow-wrap: anywhere;
+}
+.post article .conf-list > li::before {
+  content: "";
+  position: absolute;
+  top: 27px;
+  left: -33px;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--global-bg-color);
+  border-radius: 50%;
+  background: var(--design-accent);
+}
+.post article .conf-list > li > br { display: none; }
+.post article .conf-list > li > .conf-date {
+  order: -1;
+  display: inline-block;
+  padding: 4px 9px;
+  margin-bottom: 3px;
+  border-radius: 5px;
+  color: var(--design-accent);
+  background: var(--design-active);
+  font-size: .82rem;
+  font-weight: 500;
+}
+.post article .conf-list > li > strong { font-size: 1.06rem; font-weight: 600; }
+.post article .conf-list > li > .conf-venue { font-size: .9rem; color: var(--global-text-color-light); }
+.post article .conf-list > li > .conf-contrib { margin-top: 2px; }
+/* News: use the existing date and announcement table as a timeline.
+   Scope to the dedicated News page, not the compact homepage news section. */
+.post article > .news > .table-responsive {
+  overflow: visible;
+  border-left: 2px solid var(--design-edge);
+  padding-left: 25px;
+  margin: 22px 0 28px 10px;
+}
+.post article > .news table,
+.post article > .news table tbody { display: block; width: 100%; background: transparent; }
+.post article > .news table tr {
+  position: relative;
+  display: block;
+  margin: 0 0 18px;
+  padding: 18px 20px;
+  border: 1px solid var(--design-edge);
+  border-radius: 12px;
+  background: linear-gradient(165deg,var(--design-card-top),var(--design-card-bottom));
+  box-shadow: var(--design-panel-shadow);
+  overflow-wrap: anywhere;
+}
+.post article > .news table tr::before {
+  content: "";
+  position: absolute;
+  top: 27px;
+  left: -33px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--global-bg-color);
+  background: var(--design-accent);
+}
+.post article > .news table th,
+.post article > .news table td { border: 0; background: transparent; color: var(--global-text-color); }
+.post article > .news table th {
+  display: inline-block;
+  width: auto !important;
+  padding: 4px 9px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  background: var(--design-active);
+  color: var(--design-accent);
+  font-size: .82rem;
+  font-weight: 500;
+}
+.post article > .news table td { display: block; padding: 0; line-height: 1.6; }
+.post article > .news table td .news-title { font-weight: 600; font-size: 1.06rem; }
+/* Resources: each heading and following list form a visually unified panel.
+   Existing headings, anchors and all links remain unchanged. */
+.post article:has(> #useful-nuclear-physics-links) > h2 {
+  margin: 24px 0 0;
+  padding: 20px 22px 12px;
+  background: var(--design-card-top);
+  border: 1px solid var(--design-edge);
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+.post article:has(> #useful-nuclear-physics-links) > h2 + ul {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 0 24px;
+  list-style: none;
+  padding: 0 22px 16px;
+  margin: 0 0 24px;
+  border: 1px solid var(--design-edge);
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  background: linear-gradient(180deg,var(--design-card-top),var(--design-card-bottom));
+  box-shadow: var(--design-card-shadow);
+}
+.post article:has(> #useful-nuclear-physics-links) > h2 + ul > li {
+  min-width: 0;
+  border-top: 1px solid var(--design-edge);
+  margin: 0;
+}
+.post article:has(> #useful-nuclear-physics-links) > h2 + ul > li > a {
+  display: block;
+  padding: 10px 2px;
+  overflow-wrap: anywhere;
+}
+.post article:has(> #useful-nuclear-physics-links) > h2 + ul > li > a:hover {
+  background: var(--design-hover);
+  border-radius: 4px;
+}
+@media (max-width: 575.98px) {
+  .post article .pub-tabs > .pub-tab { flex: 1 1 auto; padding: 9px; font-size: .85rem; }
+  .post article .conf-list, .post article > .news > .table-responsive { padding-left: 17px; margin-left: 7px; }
+  .post article .conf-list > li, .post article > .news table tr { padding: 15px; }
+  .post article .conf-list > li::before, .post article > .news table tr::before { left: -25px; }
+  .post article:has(> #useful-nuclear-physics-links) > h2 { padding: 16px 16px 12px; }
+  .post article:has(> #useful-nuclear-physics-links) > h2 + ul { grid-template-columns: 1fr; padding: 0 16px 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .post article .pub-tabs > .pub-tab { transition: none; } }
+
+/* Match the preview's accent links and full-width publication filter. */
+.post article #bibsearch { max-width: none; margin-right: 0; }
+.post article .publications h2.bibliography { text-align: left; }
+.post article .conf-list > li > strong > a,
+.post article > .news table td a,
+.post article:has(> #useful-nuclear-physics-links) > h2 + ul > li > a {
+  color: var(--design-accent);
+}
