@@ -1,0 +1,127 @@
+/* Academic website redesign — shared visual overrides.
+   Keep the theme's existing stylesheets, layouts and navigation behavior. */
+:root {
+  --design-accent: #b509ac;
+  --design-nav-bg: #f6f4f7;
+  --design-surface: #fff;
+  --design-edge: #e5dfe6;
+  --design-active: #f7eaf6;
+  --design-hover: #f4f0f5;
+  --design-nav-shadow: 0 3px 12px rgba(40,25,45,.07), 0 1px 2px rgba(40,25,45,.035);
+  --design-card-top: #fff;
+  --design-card-bottom: #faf8fb;
+  --design-card-base: #e6e0e7;
+  --design-card-shadow: 0 4px 0 var(--design-card-base), 0 7px 15px rgba(40,25,45,.085), 0 17px 28px -18px rgba(40,25,45,.20);
+  --design-card-hover-shadow: 0 5px 0 var(--design-card-base), 0 12px 22px rgba(40,25,45,.12), 0 24px 34px -18px rgba(40,25,45,.24);
+}
+html[data-theme="dark"] {
+  --design-accent: #2698ba;
+  --design-nav-bg: #191b1d;
+  --design-surface: #26292b;
+  --design-edge: #3d454a;
+  --design-active: #203a43;
+  --design-hover: #30373a;
+  --design-nav-shadow: 0 4px 12px #0005, 0 1px 2px #0004;
+  --design-card-top: #292c2e;
+  --design-card-bottom: #222426;
+  --design-card-base: #17191a;
+  --design-card-shadow: 0 4px 0 var(--design-card-base), 0 8px 18px #0005, 0 18px 28px -18px #0009;
+  --design-card-hover-shadow: 0 5px 0 var(--design-card-base), 0 14px 26px #0007, 0 24px 34px -18px #000b;
+}
+/* Do not change the fixed header height or mobile collapse behavior. */
+#navbar.navbar {
+  background: var(--design-nav-bg);
+  border-bottom: 1px solid var(--design-edge);
+  box-shadow: 0 2px 8px rgba(0,0,0,.04);
+}
+#navbar .navbar-menu-list {
+  border: 1px solid var(--design-edge);
+  border-radius: 10px;
+  background: var(--design-surface);
+  box-shadow: var(--design-nav-shadow);
+  padding: 2px 5px;
+  gap: 2px;
+}
+#navbar .navbar-menu-list > .nav-item > a.nav-link {
+  border-radius: 6px;
+  white-space: nowrap;
+  transition: background-color .15s, color .15s, box-shadow .15s;
+}
+#navbar .navbar-menu-list > .nav-item > a.nav-link:hover,
+#navbar .navbar-menu-list > .nav-item > a.nav-link:focus-visible {
+  background: var(--design-hover);
+  color: var(--design-accent);
+  text-decoration: none;
+}
+#navbar .navbar-menu-list > .nav-item.active > a.nav-link,
+#navbar .navbar-menu-list > .nav-item > a.nav-link[aria-current="page"] {
+  background: var(--design-active);
+  color: var(--design-accent);
+  box-shadow: inset 0 -2px var(--design-accent);
+  font-weight: 600;
+}
+#navbar #search-toggle, #navbar #light-toggle {
+  border-radius: 6px;
+}
+#navbar #search-toggle:hover, #navbar #light-toggle:hover {
+  background: var(--design-hover);
+}
+/* Existing homepage and research landing cards. Higher specificity keeps
+   the shared styling effective when page-local styles are also present. */
+.home-research-grid > .home-research-card,
+.research-landing-rows > a.research-row {
+  background: linear-gradient(165deg, var(--design-card-top), var(--design-card-bottom));
+  border: 1px solid var(--design-edge);
+  border-radius: 12px;
+  box-shadow: var(--design-card-shadow);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.home-research-grid > .home-research-card:focus-within,
+.research-landing-rows > a.research-row:focus-visible {
+  border-color: var(--design-accent);
+  box-shadow: var(--design-card-hover-shadow);
+}
+@media (hover: hover) and (pointer: fine) {
+  .home-research-grid > .home-research-card:hover,
+  .research-landing-rows > a.research-row:hover {
+    transform: translateY(-5px);
+    border-color: var(--design-accent);
+    box-shadow: var(--design-card-hover-shadow);
+  }
+}
+body .home-research-grid { gap: 20px; }
+body .research-landing-rows { gap: 20px; }
+/* Profile wrapper to be added in the next stage; not active until present. */
+.profile-hero {
+  display: flow-root;
+  position: relative;
+  border: 1px solid var(--design-edge);
+  border-radius: 16px;
+  background: linear-gradient(180deg, var(--design-active), var(--design-card-top) 38%);
+  box-shadow: var(--design-nav-shadow);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+.profile-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--design-accent);
+}
+@media (max-width: 768px) {
+  .profile-hero { padding: 1.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-research-grid > .home-research-card,
+  .research-landing-rows > a.research-row,
+  #navbar .navbar-menu-list > .nav-item > a.nav-link {
+    transition: none;
+    transform: none;
+  }
+  .home-research-grid > .home-research-card:hover,
+  .research-landing-rows > a.research-row:hover { transform: none; }
+}
