@@ -68,6 +68,22 @@ nav: false
 .join-us-page .ju-facility-card .ju-photo-pair .ju-photo {min-width:0;}
 @media(max-width:650px){.join-us-page .ju-facility-grid,.join-us-page .ju-facility-card .ju-photo-pair{grid-template-columns:1fr;}}
 
+
+/* A single introductory photograph, without cropping or stretching. */
+.join-us-page .ju-hero { grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); align-items:center; }
+.join-us-page .ju-hero .ju-intro { min-width:0; }
+.join-us-page .ju-hero-media { display:block; padding:20px 20px 20px 0; min-width:0; }
+.join-us-page .ju-hero .ju-hero-media figure { display:block; margin:0; border:1px solid var(--design-edge); border-radius:8px; overflow:hidden; }
+.join-us-page .ju-hero .ju-hero-media img { display:block; width:100%; height:auto; min-height:0; max-height:none; aspect-ratio:auto; object-fit:contain; flex:none; }
+.join-us-page .ju-hero .ju-hero-media figcaption { padding:8px 10px; line-height:1.45; }
+/* Preserve every axis and label on the particle-identification plot. */
+.join-us-page .ju-photo.ju-data-plot img { background:#fff; object-fit:contain; }
+@media(max-width:820px) {
+ .join-us-page .ju-hero { grid-template-columns:minmax(0,1fr); }
+ .join-us-page .ju-hero-media { padding:0 20px 20px; width:100%; max-width:600px; justify-self:center; }
+}
+@media(max-width:480px) { .join-us-page .ju-hero-media { padding:0 14px 14px; } }
+
 </style>
 
 <div class="join-us-page">
@@ -77,7 +93,7 @@ nav: false
   <h2 id="ju-intro-heading">Explore the physics of nuclei and the cosmos</h2>
 
   <p>Are you curious about how the elements were formed, how stars 
-  evolve, or how exotic atomic nuclei behave?</p>
+  evolve, or how atomic nuclei behave?</p>
 
   <p>Our research group at the Saha Institute of Nuclear Physics (SINP) 
   seeks to address some of the fundamental questions about nature: the 
@@ -86,7 +102,7 @@ nav: false
   their evolution and death, and the behaviour of matter under the 
   extreme temperatures and densities encountered in astrophysical 
   environments. We also investigate the structure and reaction dynamics 
-  of atomic nuclei, with particular interest in exotic nuclei and 
+  of atomic nuclei, with particular interest in weakly bound nuclei and their unique properties such as
   alpha clustering.</p>
 
   <p>To explore these questions, we perform nuclear physics experiments 
@@ -96,16 +112,18 @@ nav: false
   fascinating questions and develop their research careers in 
   experimental nuclear physics and nuclear astrophysics.</p>
 <div class="ju-actions"><a class="ju-action primary" href="{{ '/opportunities/' | relative_url }}">Current opportunities →</a><a class="ju-action" href="{{ '/contact/' | relative_url }}">Get in touch</a></div></div>
-<figure><img src="{{ '/assets/img/join_us/data_analysis.png' | relative_url }}" loading="lazy" decoding="async" alt="Experimental control-room workstation"><figcaption>Monitoring accelerator and experimental conditions.</figcaption></figure>
+<div class="ju-hero-media">
+<figure><img src="{{ '/assets/img/join_us/data_analysis.png' | relative_url }}" decoding="async" alt="Researcher working at a multi-screen experimental workstation"><figcaption>Monitoring experimental conditions and analysing data.</figcaption></figure>
+</div>
 </section>
 <section class="ju-section" id="student-research"><h2>What will you do as a researcher?</h2>
 <p class="ju-lead">From a scientific question to a physical result, you will have the opportunity to develop research skills across several stages of an experiment. The balance of experimental and computational work will depend on your project.</p>
 <div class="ju-grid">
 <div class="ju-card"><figure class="ju-photo"><img src="{{ '/assets/img/join_us/detector_development.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Detector assembly with ribbon cables inside a scattering chamber"><figcaption>Charged-particle detector assembly.</figcaption></figure><h3>Design and develop experiments</h3><p>Help design detection systems, characterize detectors, work with nuclear electronics and data acquisition, and plan measurements.</p></div>
-<div class="ju-card"><figure class="ju-photo"><img src="{{ '/assets/img/join_us/accelerator_experiment.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Experimental chamber, electronics racks and beamline instrumentation"><figcaption>Experimental setup during accelerator-based research.</figcaption></figure><h3>Perform accelerator experiments</h3><p>Prepare experimental setups, participate in beamtime where available, monitor data quality and work with collaborators to measure nuclear reactions.</p></div>
-<div class="ju-card"><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/simulation.png' | relative_url }}" loading="lazy" decoding="async" alt="NPTool simulation interface showing detector geometry and particle trajectories"><figcaption>Detector geometry and particle tracking in NPTool.</figcaption></figure><h3>Simulate experiments and reactions</h3><p>Use reaction kinematics and Monte Carlo simulations to understand detector response, optimize experimental geometries and estimate detection efficiencies.</p></div>
-<div class="ju-card"><figure class="ju-photo"><img src="{{ '/assets/img/join_us/data_analysis.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Experimental monitoring and data analysis workstation"><figcaption>Experimental monitoring and data analysis.</figcaption></figure><h3>Extract physics from data</h3><p>Analyse data, extract cross sections, investigate reaction mechanisms, and quantify statistical and systematic uncertainties.</p></div>
-<div class="ju-card ju-wide ju-photo-row"><figure class="ju-photo"><img src="{{ '/assets/img/join_us/scientific_communication.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Scientific meeting auditorium with a presentation about ISOLDE target production"><figcaption>Scientific exchange at an ISOLDE meeting.</figcaption></figure><div><h3>Interpret and communicate your results</h3><p>Connect nuclear reaction measurements with questions in nuclear structure and astrophysics. Develop scientific writing and presentation skills through group discussions, conferences and contributions to publications, as appropriate to your project.</p></div></div>
+<div class="ju-card"><figure class="ju-photo"><img src="{{ '/assets/img/join_us/accelerator_experiment.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Experimental chamber, electronics racks and beamline instrumentation"><figcaption>Experimental setup with electronics and DAQ.</figcaption></figure><h3>Perform accelerator experiments</h3><p>Prepare experimental setups, participate in beamtime, monitor data quality and work with collaborators to measure nuclear reaction cross sections.</p></div>
+<div class="ju-card"><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/simulation.png' | relative_url }}" loading="lazy" decoding="async" alt="NPTool simulation interface showing detector geometry and particle trajectories"><figcaption>Detector geometry and particle tracking in NPTool.</figcaption></figure><h3>Simulate experiments and reactions</h3><p>Use Monte Carlo simulations to understand detector response, optimize experimental geometries and estimate detection efficiencies.</p></div>
+<div class="ju-card"><figure class="ju-photo ju-contain ju-data-plot"><img src="{{ '/assets/img/join_us/dE_E.png' | relative_url }}" loading="lazy" decoding="async" alt="Delta E versus E particle-identification spectrum with proton, deuteron, helium-3 and alpha-particle bands"><figcaption>Particle identification using a ΔE–E spectrum.</figcaption></figure><h3>Extract physics from data</h3><p>Analyse data, extract cross sections, investigate reaction mechanisms.</p></div>
+<div class="ju-card ju-wide ju-photo-row"><figure class="ju-photo"><img src="{{ '/assets/img/join_us/scientific_communication.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Scientific meeting auditorium at CERN."><figcaption>Scientific exchange at an ISOLDE meeting.</figcaption></figure><div><h3>Interpret and communicate your results</h3><p>Connect nuclear reaction measurements with questions in nuclear structure and astrophysics. Develop scientific writing and presentation skills through group discussions, conferences and contributions to publications, as appropriate to your project.</p></div></div>
 </div></section>
 <section class="ju-section" id="skills"><h2>Skills and training</h2><p class="ju-lead">Depending on the research project, you may gain experience with the following experimental and computational methods.</p>
 <div class="ju-grid">
@@ -116,7 +134,7 @@ nav: false
 </div></section>
 <section class="ju-section" id="facilities"><h2>Research facilities and experience</h2><p class="ju-lead">Our developing research programme in Kolkata builds on experience at accelerator laboratories in India, Europe and the United States.</p>
 <div class="ju-facility-group"><h3>Research programme in India</h3><div class="ju-facility-grid"><div class="ju-card ju-facility-card"><h4>FRENA, SINP</h4><p class="ju-location">Kolkata, India</p><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/frena.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Panoramic view of the accelerator hall"><figcaption>FRENA accelerator hall.</figcaption></figure><p>Developing a low-energy charged-particle nuclear astrophysics research programme.</p></div><div class="ju-card ju-facility-card"><h4>VECC</h4><p class="ju-location">Kolkata, India</p><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/vecc_scc.jpeg' | relative_url }}" loading="lazy" decoding="async" alt="Metal scattering chamber and beamline equipment"><figcaption>Scattering chamber at VECC.</figcaption></figure><p>Planned heavy-ion reaction studies and nuclear structure experiments.</p></div></div></div>
-<div class="ju-facility-group"><h3>Previous international research experience</h3><div class="ju-facility-grid"><div class="ju-card ju-facility-card ju-wide"><h4>ISOLDE, CERN</h4><p class="ju-location">Switzerland</p><div class="ju-photo-pair"><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/isolde.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Experimental hall with radioactive-ion beamline equipment"><figcaption>ISOLDE experimental hall.</figcaption></figure><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/cern.png' | relative_url }}" loading="lazy" decoding="async" alt="Illuminated Globe of Science and Innovation at night"><figcaption>CERN campus.</figcaption></figure></div><p>Previous research with radioactive-ion beams and charged-particle reaction measurements.</p></div><div class="ju-card ju-facility-card"><h4>FRIB, Michigan State University</h4><p class="ju-location">USA</p><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/frib.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Experimental hall with platforms and accelerator equipment"><figcaption>Experimental facility at FRIB.</figcaption></figure><p>Previous research involving charge-exchange reactions and rare isotope beams.</p></div><div class="ju-card ju-facility-card"><h4>Cyclotron Institute, Texas A&amp;M University</h4><p class="ju-location">USA</p><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/texas.jpeg' | relative_url }}" loading="lazy" decoding="async" alt="Photograph outside the Cyclotron Institute next to the building sign"><figcaption>Outside the Cyclotron Institute.</figcaption></figure><p>Previous research in low-energy nuclear physics and nuclear astrophysics.</p></div></div></div>
+<div class="ju-facility-group"><h3>Previous international research experience</h3><div class="ju-facility-grid"><div class="ju-card ju-facility-card ju-wide"><h4>ISOLDE, CERN</h4><p class="ju-location">Switzerland</p><div class="ju-photo-pair"><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/isolde.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Experimental hall with radioactive-ion beamline equipment"><figcaption>ISOLDE experimental hall.</figcaption></figure><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/cern.png' | relative_url }}" loading="lazy" decoding="async" alt="Illuminated Globe of Science and Innovation at night"><figcaption>CERN campus.</figcaption></figure></div><p>Previous research with radioactive-ion beams and charged-particle reaction measurements.</p></div><div class="ju-card ju-facility-card"><h4>FRIB, Michigan State University</h4><p class="ju-location">USA</p><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/frib_gretina.jpeg' | relative_url }}" loading="lazy" decoding="async" alt="Experimental detector assembly and beamline at FRIB"><figcaption>Experimental detector setup at FRIB.</figcaption></figure><p>Previous research involving charge-exchange reactions and rare isotope beams.</p></div><div class="ju-card ju-facility-card"><h4>Cyclotron Institute, Texas A&amp;M University</h4><p class="ju-location">USA</p><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/texas.jpeg' | relative_url }}" loading="lazy" decoding="async" alt="Photograph outside the Cyclotron Institute next to the building sign"><figcaption>Outside the Cyclotron Institute.</figcaption></figure><p>Previous research in low-energy nuclear physics and nuclear astrophysics.</p></div></div></div>
 <p class="ju-note">Participation in future experiments and collaborations depends on the project, approvals and available beamtime.</p></section>
 <section class="ju-section" id="how-to-join"><div class="ju-cta"><h2>Who are we looking for?</h2><p>I welcome students who are enthusiastic about physics, curious about nature and willing to learn. Prior experience in nuclear physics experiments is not essential; a strong foundation in physics and an interest in experimental or computational research are valuable starting points.</p><p>If you are interested in pursuing a Ph.D. or a student research project, please get in touch to discuss your interests and possible projects. Formal admissions and eligibility follow the applicable SINP procedures.</p><div class="ju-actions"><a class="ju-action primary" href="{{ '/opportunities/' | relative_url }}">Explore research opportunities →</a><a class="ju-action" href="{{ '/contact/' | relative_url }}">Contact me</a></div></div></section>
 </div>
