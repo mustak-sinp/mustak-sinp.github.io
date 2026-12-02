@@ -1,0 +1,460 @@
+/* Academic website redesign — shared visual overrides.
+   Keep the theme's existing stylesheets, layouts and navigation behavior. */
+:root {
+  --design-accent: #b509ac;
+  --design-nav-bg: #f6f4f7;
+  --design-surface: #fff;
+  --design-edge: #e5dfe6;
+  --design-active: #f7eaf6;
+  --design-hover: #f4f0f5;
+  --design-nav-shadow: 0 3px 12px rgba(40,25,45,.07), 0 1px 2px rgba(40,25,45,.035);
+  --design-card-top: #fff;
+  --design-card-bottom: #faf8fb;
+  --design-card-base: #e6e0e7;
+  --design-card-shadow: 0 4px 0 var(--design-card-base), 0 7px 15px rgba(40,25,45,.085), 0 17px 28px -18px rgba(40,25,45,.20);
+  --design-card-hover-shadow: 0 5px 0 var(--design-card-base), 0 12px 22px rgba(40,25,45,.12), 0 24px 34px -18px rgba(40,25,45,.24);
+}
+html[data-theme="dark"] {
+  --design-accent: #2698ba;
+  --design-nav-bg: #191b1d;
+  --design-surface: #26292b;
+  --design-edge: #3d454a;
+  --design-active: #203a43;
+  --design-hover: #30373a;
+  --design-nav-shadow: 0 4px 12px #0005, 0 1px 2px #0004;
+  --design-card-top: #292c2e;
+  --design-card-bottom: #222426;
+  --design-card-base: #17191a;
+  --design-card-shadow: 0 4px 0 var(--design-card-base), 0 8px 18px #0005, 0 18px 28px -18px #0009;
+  --design-card-hover-shadow: 0 5px 0 var(--design-card-base), 0 14px 26px #0007, 0 24px 34px -18px #000b;
+}
+/* Do not change the fixed header height or mobile collapse behavior. */
+#navbar.navbar {
+  background: var(--design-nav-bg);
+  border-bottom: 1px solid var(--design-edge);
+  box-shadow: 0 2px 8px rgba(0,0,0,.04);
+}
+#navbar .navbar-menu-list {
+  border: 1px solid var(--design-edge);
+  border-radius: 10px;
+  background: var(--design-surface);
+  box-shadow: var(--design-nav-shadow);
+  padding: 2px 5px;
+  gap: 2px;
+}
+#navbar .navbar-menu-list > .nav-item > a.nav-link {
+  border-radius: 6px;
+  white-space: nowrap;
+  transition: background-color .15s, color .15s, box-shadow .15s;
+}
+#navbar .navbar-menu-list > .nav-item > a.nav-link:hover,
+#navbar .navbar-menu-list > .nav-item > a.nav-link:focus-visible {
+  background: var(--design-hover);
+  color: var(--design-accent);
+  text-decoration: none;
+}
+#navbar .navbar-menu-list > .nav-item.active > a.nav-link {
+  background: var(--design-active);
+  color: var(--design-accent);
+  box-shadow: inset 0 -2px var(--design-accent);
+  font-weight: 600;
+}
+#navbar #search-toggle, #navbar #light-toggle {
+  border-radius: 6px;
+}
+#navbar #search-toggle:hover, #navbar #light-toggle:hover {
+  background: var(--design-hover);
+}
+/* Existing homepage and research landing cards. Higher specificity keeps
+   the shared styling effective when page-local styles are also present. */
+.home-research-grid > .home-research-card,
+.research-landing-rows > a.research-row {
+  background: linear-gradient(165deg, var(--design-card-top), var(--design-card-bottom));
+  border: 1px solid var(--design-edge);
+  border-radius: 12px;
+  box-shadow: var(--design-card-shadow);
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.home-research-grid > .home-research-card:focus-within,
+.research-landing-rows > a.research-row:focus-visible {
+  border-color: var(--design-accent);
+  box-shadow: var(--design-card-hover-shadow);
+}
+@media (hover: hover) and (pointer: fine) {
+  .home-research-grid > .home-research-card:hover,
+  .research-landing-rows > a.research-row:hover {
+    transform: translateY(-5px);
+    border-color: var(--design-accent);
+    box-shadow: var(--design-card-hover-shadow);
+  }
+}
+body .home-research-grid { gap: 20px; }
+body .research-landing-rows { gap: 20px; }
+/* Profile wrapper to be added in the next stage; not active until present. */
+.profile-hero {
+  display: flow-root;
+  position: relative;
+  border: 1px solid var(--design-edge);
+  border-radius: 16px;
+  background: linear-gradient(180deg, var(--design-active), var(--design-card-top) 38%);
+  box-shadow: var(--design-nav-shadow);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+.profile-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 24px;
+  right: 24px;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--design-accent);
+}
+@media (max-width: 768px) {
+  .profile-hero { padding: 1.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-research-grid > .home-research-card,
+  .research-landing-rows > a.research-row,
+  #navbar .navbar-menu-list > .nav-item > a.nav-link {
+    transition: none;
+    transform: none;
+  }
+  .home-research-grid > .home-research-card:hover,
+  .research-landing-rows > a.research-row:hover { transform: none; }
+}
+
+/* Phase 2: match the approved design using the actual Jekyll markup.
+   Preserve existing text, publication filtering, links and page layouts. */
+:root {
+  --design-panel-shadow: 0 2px 0 var(--design-card-base), 0 5px 14px rgba(40,25,45,.07);
+}
+html[data-theme="dark"] {
+  --design-panel-shadow: 0 2px 0 var(--design-card-base), 0 5px 14px #0005;
+}
+/* Publications: lifted category control, filter, year rules and DOI links.
+   Keep bibliography entries lightweight for long author lists. */
+.post article .pub-tabs {
+  padding: 7px;
+  gap: 7px;
+  background: var(--design-nav-bg);
+  border: 1px solid var(--design-edge);
+  border-radius: 10px;
+  box-shadow: var(--design-panel-shadow);
+}
+.post article .pub-tabs > .pub-tab {
+  margin: 0;
+  padding: 9px 14px;
+  border: 1px solid var(--design-edge);
+  border-radius: 7px;
+  background: var(--design-surface);
+  box-shadow: 0 2px 3px #00000008;
+  transition: background-color .15s, color .15s;
+}
+.post article .pub-tabs > .pub-tab:hover { background: var(--design-hover); }
+.post article .pub-tabs > .pub-tab.active,
+.post article .pub-tabs > .pub-tab[aria-selected="true"] {
+  color: var(--design-accent);
+  background: var(--design-active);
+  box-shadow: 0 2px 4px #00000012, inset 0 -2px var(--design-accent);
+  font-weight: 600;
+}
+.post article #bibsearch {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  border: 1px solid var(--design-edge);
+  border-radius: 8px;
+  background: var(--design-surface);
+  color: var(--global-text-color);
+  box-shadow: inset 0 1px 4px #00000008, 0 2px 4px #00000008;
+}
+.post article #bibsearch:focus { outline: 2px solid var(--design-accent); outline-offset: 2px; }
+.post article .publications h2.bibliography {
+  border-bottom: 1px solid var(--design-edge);
+  color: var(--global-text-color);
+  font-weight: 500;
+  padding: 0 0 10px;
+  margin: 28px 0 0;
+}
+.post article .pub-panel ol.bibliography > li {
+  padding: 16px 0;
+  margin: 0;
+  border-bottom: 1px solid var(--design-edge);
+}
+.post article .publications .links a.btn {
+  border: 1px solid var(--design-accent);
+  border-radius: 6px;
+  color: var(--design-accent);
+  background: var(--design-surface);
+  box-shadow: 0 2px 3px #00000010;
+}
+.post article .publications .links a.btn:hover {
+  background: var(--design-active);
+  color: var(--design-accent);
+}
+/* Conferences: date-first timeline using the existing list and all entries. */
+.post article .conf-list {
+  list-style: none;
+  border-left: 2px solid var(--design-edge);
+  margin: 26px 0 28px 10px;
+  padding-left: 25px;
+}
+.post article .conf-list > li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 18px 20px;
+  margin-bottom: 18px;
+  border: 1px solid var(--design-edge);
+  border-radius: 12px;
+  background: linear-gradient(165deg,var(--design-card-top),var(--design-card-bottom));
+  box-shadow: var(--design-panel-shadow);
+  overflow-wrap: anywhere;
+}
+.post article .conf-list > li::before {
+  content: "";
+  position: absolute;
+  top: 27px;
+  left: -33px;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--global-bg-color);
+  border-radius: 50%;
+  background: var(--design-accent);
+}
+.post article .conf-list > li > br { display: none; }
+.post article .conf-list > li > .conf-date {
+  order: -1;
+  display: inline-block;
+  padding: 4px 9px;
+  margin-bottom: 3px;
+  border-radius: 5px;
+  color: var(--design-accent);
+  background: var(--design-active);
+  font-size: .82rem;
+  font-weight: 500;
+}
+.post article .conf-list > li > strong { font-size: 1.06rem; font-weight: 600; }
+.post article .conf-list > li > .conf-venue { font-size: .9rem; color: var(--global-text-color-light); }
+.post article .conf-list > li > .conf-contrib { margin-top: 2px; }
+/* News: use the existing date and announcement table as a timeline.
+   Scope to the dedicated News page, not the compact homepage news section. */
+.post article > .news > .table-responsive {
+  overflow: visible;
+  border-left: 2px solid var(--design-edge);
+  padding-left: 25px;
+  margin: 22px 0 28px 10px;
+}
+.post article > .news table,
+.post article > .news table tbody { display: block; width: 100%; background: transparent; }
+.post article > .news table tr {
+  position: relative;
+  display: block;
+  margin: 0 0 18px;
+  padding: 18px 20px;
+  border: 1px solid var(--design-edge);
+  border-radius: 12px;
+  background: linear-gradient(165deg,var(--design-card-top),var(--design-card-bottom));
+  box-shadow: var(--design-panel-shadow);
+  overflow-wrap: anywhere;
+}
+.post article > .news table tr::before {
+  content: "";
+  position: absolute;
+  top: 27px;
+  left: -33px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid var(--global-bg-color);
+  background: var(--design-accent);
+}
+.post article > .news table th,
+.post article > .news table td { border: 0; background: transparent; color: var(--global-text-color); }
+.post article > .news table th {
+  display: inline-block;
+  width: auto !important;
+  padding: 4px 9px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  background: var(--design-active);
+  color: var(--design-accent);
+  font-size: .82rem;
+  font-weight: 500;
+}
+.post article > .news table td { display: block; padding: 0; line-height: 1.6; }
+.post article > .news table td .news-title { font-weight: 600; font-size: 1.06rem; }
+/* Resources: each heading and following list form a visually unified panel.
+   Existing headings, anchors and all links remain unchanged. */
+.post article:has(> #useful-nuclear-physics-links) > h2 {
+  margin: 24px 0 0;
+  padding: 20px 22px 12px;
+  background: var(--design-card-top);
+  border: 1px solid var(--design-edge);
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+.post article:has(> #useful-nuclear-physics-links) > h2 + ul {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 0 24px;
+  list-style: none;
+  padding: 0 22px 16px;
+  margin: 0 0 24px;
+  border: 1px solid var(--design-edge);
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  background: linear-gradient(180deg,var(--design-card-top),var(--design-card-bottom));
+  box-shadow: var(--design-card-shadow);
+}
+.post article:has(> #useful-nuclear-physics-links) > h2 + ul > li {
+  min-width: 0;
+  border-top: 1px solid var(--design-edge);
+  margin: 0;
+}
+.post article:has(> #useful-nuclear-physics-links) > h2 + ul > li > a {
+  display: block;
+  padding: 10px 2px;
+  overflow-wrap: anywhere;
+}
+.post article:has(> #useful-nuclear-physics-links) > h2 + ul > li > a:hover {
+  background: var(--design-hover);
+  border-radius: 4px;
+}
+@media (max-width: 575.98px) {
+  .post article .pub-tabs > .pub-tab { flex: 1 1 auto; padding: 9px; font-size: .85rem; }
+  .post article .conf-list, .post article > .news > .table-responsive { padding-left: 17px; margin-left: 7px; }
+  .post article .conf-list > li, .post article > .news table tr { padding: 15px; }
+  .post article .conf-list > li::before, .post article > .news table tr::before { left: -25px; }
+  .post article:has(> #useful-nuclear-physics-links) > h2 { padding: 16px 16px 12px; }
+  .post article:has(> #useful-nuclear-physics-links) > h2 + ul { grid-template-columns: 1fr; padding: 0 16px 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .post article .pub-tabs > .pub-tab { transition: none; } }
+
+/* Match the preview's accent links and full-width publication filter. */
+.post article #bibsearch { max-width: none; margin-right: 0; }
+.post article .publications h2.bibliography { text-align: left; }
+.post article .conf-list > li > strong > a,
+.post article > .news table td a,
+.post article:has(> #useful-nuclear-physics-links) > h2 + ul > li > a {
+  color: var(--design-accent);
+}
+
+/* Phase 3: finish profile, contact, recruitment and responsive navigation. */
+:root {
+  --design-link-text: #a30b9a;
+  --design-secondary-text: #55515a;
+}
+html[data-theme="dark"] {
+  --design-link-text: #75d2e8;
+  --design-secondary-text: #c1c7cb;
+}
+/* Accent color remains unchanged for borders/active indicators. Use a more
+   legible foreground on the tinted surfaces in both color schemes. */
+#navbar .navbar-menu-list > .nav-item.active > a.nav-link,
+.post article .pub-tabs > .pub-tab.active,
+.post article .pub-tabs > .pub-tab[aria-selected="true"],
+.post article .conf-list > li > .conf-date,
+.post article > .news table th,
+.post article .conf-list > li > strong > a,
+.post article > .news table td a,
+.post article:has(> #useful-nuclear-physics-links) > h2 + ul > li > a {
+  color: var(--design-link-text);
+}
+.post article .conf-list > li > .conf-venue { color: var(--design-secondary-text); }
+html[data-theme="dark"] .home-research-card a,
+html[data-theme="dark"] .home-section-header a,
+html[data-theme="dark"] .research-row a,
+html[data-theme="dark"] .profile-hero p a,
+html[data-theme="dark"] .profile-hero .research-tags span,
+html[data-theme="dark"] .profile-hero .home-quick-links a:not(:hover),
+html[data-theme="dark"] .post article .publications .links a.btn {
+  color: var(--design-link-text);
+}
+/* Profile contains existing header, picture, biography, tags and quick links.
+   Keep theme float behavior on larger screens and stack on small screens. */
+.post article > .profile-hero {
+  padding: clamp(20px, 3vw, 34px);
+  margin: 0 0 28px;
+  background: linear-gradient(180deg, var(--design-card-top), var(--design-card-bottom));
+  background: linear-gradient(180deg, color-mix(in srgb, var(--design-active) 38%, var(--design-card-top)), var(--design-card-top) 45%, var(--design-card-bottom));
+  box-shadow: var(--design-card-shadow);
+}
+.post article > .profile-hero > .post-header { margin-bottom: 18px; }
+.profile-hero .profile { margin-bottom: 12px; }
+.profile-hero .profile .more-info { color: var(--design-secondary-text); }
+.profile-hero .profile figure img { box-shadow: 0 5px 16px rgba(0,0,0,.14); }
+.profile-hero .home-interests { padding-top: 14px; margin-bottom: 18px; }
+.profile-hero .home-quick-links { margin: 16px 0 0; }
+.profile-hero .home-quick-links a { box-shadow: 0 2px 3px #0000000e; }
+.profile-hero + .clearfix > .home-section:first-child { margin-top: 30px; }
+@media (max-width: 650px) {
+  .post article > .profile-hero { padding: 20px 16px; border-radius: 13px; }
+  .profile-hero > .profile.float-right { float: none !important; width: min(100%, 250px); margin: 0 auto 22px; }
+  .profile-hero .home-quick-links { gap: 8px; }
+  .profile-hero .home-quick-links a { padding: 7px 10px; }
+}
+/* Contact and Opportunities — no change to wording or external links. */
+.post article > .design-contact-panel,
+.post article > .design-opportunity-panel {
+  position: relative;
+  padding: clamp(20px, 3vw, 28px);
+  margin: 24px 0;
+  border: 1px solid var(--design-edge);
+  border-radius: 12px;
+  background: linear-gradient(165deg,var(--design-card-top),var(--design-card-bottom));
+  box-shadow: var(--design-card-shadow);
+  overflow-wrap: anywhere;
+}
+.post article > .design-opportunity-panel { border-left: 3px solid var(--design-accent); }
+.design-contact-panel p:last-child, .design-opportunity-panel p:last-child { margin-bottom: 0; }
+.design-contact-panel p:first-child > strong { font-size: 1.2rem; }
+.design-contact-panel a, .design-opportunity-panel a { color: var(--design-link-text); }
+.post article > .design-contact-panel + .row {
+  margin: 24px 0 30px !important;
+  padding: 10px;
+  border: 1px solid var(--design-edge);
+  border-radius: 12px;
+  background: var(--design-surface);
+  box-shadow: var(--design-panel-shadow);
+}
+.design-contact-panel + .row > .col-sm { padding: 0; min-width: 0; }
+.design-contact-panel + .row iframe { display: block; width: 100%; max-width: 100%; border-radius: 8px; }
+/* Use the theme's existing nav toggle JS, but collapse at the actual width
+   required by the eight links + brand + controls rather than at 576px. */
+@media (max-width: 1023.98px) {
+  #navbar.navbar > .container { flex-wrap: wrap; }
+  #navbar .navbar-toggler-main { display: block !important; margin-left: auto; }
+  #navbar #navbarNav.navbar-collapse-main {
+    display: none !important;
+    flex: 0 0 100%; width: 100%; max-width: 100%; min-width: 0;
+    text-align: left; padding: 6px 0 10px;
+    max-height: calc(100dvh - 65px); overflow-y: auto;
+  }
+  #navbar #navbarNav.navbar-collapse-main.show { display: block !important; }
+  #navbar .navbar-menu-list { flex-direction: column; align-items: stretch; width: 100%; margin: 0; gap: 2px; }
+  #navbar .navbar-menu-list > .nav-item > a.nav-link { padding: 8px 12px; white-space: normal; }
+  #navbar .navbar-menu-list > .toggle-container { padding: 6px 12px; }
+  #navbar #search-toggle { text-align: left; width: 100%; }
+}
+
+/* Tablet/mobile: the theme's important layered flex rule can override display.
+   Collapse geometry as well as display to keep hidden links inaccessible. */
+@media (max-width: 1023.98px) {
+  #navbar #navbarNav.navbar-collapse-main:not(.show) {
+    visibility: hidden;
+    height: 0;
+    max-height: 0;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+  }
+  #navbar #navbarNav.navbar-collapse-main.show { visibility: visible; }
+}
