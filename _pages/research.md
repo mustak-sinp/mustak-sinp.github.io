@@ -125,11 +125,11 @@ nav_order: 2
 
   <a class="research-row" href="{{ '/research/nuclear-structure/' | relative_url }}">
     <div class="research-thumb">
-      <img src="{{ '/assets/img/research_page/Nuclear_Structure.png' | relative_url }}" alt="Illustration of mirror nuclei and their excitation-energy levels" loading="lazy">
+      <img src="{{ '/assets/img/research_page/alpha_cluster.png' | relative_url }}" alt="Alpha-clustering in nuclei" loading="lazy">
     </div>
     <div class="research-copy">
       <h2>Nuclear Structure</h2>
-      <p>How do exotic nuclei behave? We investigate weakly bound nuclei, scattering and breakup mechanisms, and clustering phenomenon.</p>
+      <p> We investigate the structure and reaction dynamics of nuclei via measurements of elastic scattering, breakup and transfer reactions. We are interested in understanding clustering in weakly bound nuclei.</p>
       <span class="research-cta">Explore nuclear structure <span aria-hidden="true">&rarr;</span></span>
     </div>
     <span class="research-chevron" aria-hidden="true">&rsaquo;</span>
