@@ -142,7 +142,7 @@ nav_order: 2
     <div class="research-copy">
       <h2>Join Us</h2>
       <p>Discover what it is like to pursue research in our group: hands-on experiments at accelerator facilities, planning and designing experimental setup, analysis of nuclear reaction data, Monte Carlo simulations and nuclear reaction modelling.</p>
-      <span class="research-cta">Explore student research <span aria-hidden="true">&rarr;</span></span>
+      <span class="research-cta">Explore our research <span aria-hidden="true">&rarr;</span></span>
     </div>
     <span class="research-chevron" aria-hidden="true">&rsaquo;</span>
   </a>
