@@ -594,3 +594,126 @@ body::before {
 @media (max-width: 720px), print {
   body::before { display: none; }
 }
+
+/* Homepage news — same raised timeline as the dedicated News page.
+   The existing Liquid news include continues to supply the content. */
+.post article .home-section > .news > .table-responsive {
+  max-height: none !important;
+  max-width: calc(100% - 10px);
+  width: auto !important;
+  overflow: visible;
+  border-left: 2px solid var(--design-edge);
+  padding-left: 25px;
+  margin: 16px 0 24px 10px;
+}
+.post article .home-section > .news table,
+.post article .home-section > .news table tbody {
+  display: block;
+  width: 100%;
+  margin: 0;
+  background: transparent;
+}
+.post article .home-section > .news table tr {
+  position: relative;
+  display: block;
+  margin: 0 0 16px;
+  padding: 17px 20px;
+  border: 1px solid var(--design-edge);
+  border-radius: 12px;
+  background: linear-gradient(165deg,var(--design-card-top),var(--design-card-bottom));
+  box-shadow: var(--design-panel-shadow);
+  overflow-wrap: anywhere;
+}
+.post article .home-section > .news table tr:last-child { margin-bottom: 0; }
+.post article .home-section > .news table tr::before {
+  content: "";
+  position: absolute;
+  top: 26px;
+  left: -34px;
+  width: 14px;
+  height: 14px;
+  box-sizing: border-box;
+  border: 2px solid var(--global-bg-color);
+  border-radius: 50%;
+  background: var(--design-accent);
+}
+.post article .home-section > .news table th,
+.post article .home-section > .news table td {
+  border: 0;
+  background: transparent;
+  color: var(--global-text-color);
+}
+.post article .home-section > .news table th {
+  display: inline-block;
+  width: auto !important;
+  margin: 0 0 8px;
+  padding: 5px 9px;
+  border-radius: 5px;
+  background: var(--design-active);
+  color: var(--design-link-text);
+  font-size: .875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.post article .home-section > .news table td {
+  display: block;
+  padding: 0;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+.post article .home-section > .news table td a { color: var(--design-link-text); }
+.post article .home-section > .news table td .news-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+/* Compact journal badges — selected papers and full publications list.
+   Keep the complete author lists, links and bibliography markup intact. */
+.post article .publications ol.bibliography > li > .row {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 14px;
+  margin-left: 0;
+  margin-right: 0;
+}
+.post article .publications ol.bibliography > li > .row > .abbr {
+  flex: 0 0 100px;
+  width: 100px;
+  max-width: 100px;
+  padding: 0;
+  text-align: left;
+}
+.post article .publications ol.bibliography > li > .row > .abbr abbr.badge {
+  display: inline-block;
+  width: auto !important;
+  max-width: max-content;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 5px 9px;
+  border-radius: 5px !important;
+  background: var(--design-active) !important;
+  color: var(--design-link-text) !important;
+  font-size: .8125rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: normal;
+  text-align: center;
+  box-shadow: none;
+  vertical-align: top;
+}
+.post article .publications ol.bibliography > li > .row > .col-sm-8 {
+  flex: 1 1 0;
+  width: auto;
+  max-width: none;
+  min-width: 0;
+  padding: 0;
+}
+@media (max-width: 575.98px) {
+  .post article .home-section > .news > .table-responsive { padding-left: 17px; margin-left: 7px; }
+  .post article .home-section > .news table tr { padding: 14px; }
+  .post article .home-section > .news table tr::before { left: -26px; }
+  .post article .publications ol.bibliography > li > .row { flex-wrap: wrap; gap: 7px; }
+  .post article .publications ol.bibliography > li > .row > .abbr { flex: 0 0 100%; width: 100%; max-width: 100%; }
+  .post article .publications ol.bibliography > li > .row > .col-sm-8 { flex: 0 0 100%; width: 100%; }
+}
