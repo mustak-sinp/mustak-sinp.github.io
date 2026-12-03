@@ -129,7 +129,7 @@ nav_order: 2
     </div>
     <div class="research-copy">
       <h2>Nuclear Structure</h2>
-      <p> We investigate the structure and reaction dynamics of nuclei via measurements of elastic scattering, breakup and transfer reactions. We are interested in understanding clustering in weakly bound nuclei.</p>
+      <p> We investigate the structure and reaction dynamics of nuclei via measurements of elastic scattering, breakup and transfer reactions. We are interested in understanding various aspects of clustering in weakly bound nuclei.</p>
       <span class="research-cta">Explore nuclear structure <span aria-hidden="true">&rarr;</span></span>
     </div>
     <span class="research-chevron" aria-hidden="true">&rsaquo;</span>
