@@ -297,26 +297,17 @@ html[data-theme="dark"] {
       margin-top: 26px;
     }
   }
+  /* Keep homepage layout markers invisible, without leaving empty space. */
+  .home-interests[hidden],
+  .home-quick-links[hidden] {
+    display: none !important;
+  }
+
 </style>
 
-<div class="home-interests">
-  <div class="home-interests-label">Research interests</div>
-  <div class="research-tags">
-    <span>Experimental Nuclear Astrophysics</span>
-    <span>Nuclear Reactions</span>
-    <span>Nuclear Structure</span>
-    <span>R-matrix Analysis</span>
-    <span>Radioactive Ion Beams</span>
-    <span>Charged-Particle Spectroscopy</span>
-  </div>
-</div>
-
-<div class="home-quick-links">
-  <a href="{{ '/research/' | relative_url }}">Research</a>
-  <a href="{{ '/publications/' | relative_url }}">Publications</a>
-  <a href="{{ '/opportunities/' | relative_url }}">Research Opportunities</a>
-  <a href="{{ '/contact/' | relative_url }}">Contact</a>
-</div>
+<!-- Empty layout markers retained for the custom Jekyll homepage wrapper. -->
+<div class="home-interests" hidden></div>
+<div class="home-quick-links" hidden></div>
 
 <section class="home-section">
   <div class="home-section-header">
