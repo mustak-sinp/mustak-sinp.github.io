@@ -113,7 +113,7 @@ nav_order: 2
 
   <a class="research-row" href="{{ '/research/nuclear-astrophysics/' | relative_url }}">
     <div class="research-thumb">
-      <img src="{{ '/assets/img/research_page/Nuclear_Astrophysics.png' | relative_url }}" alt="Illustration of stellar nuclear reactions and the Gamow window" loading="lazy">
+      <img src="{{ '/assets/img/research_page/bbn.png' | relative_url }}" alt="The time evolution of the primordial nuclides" loading="lazy">
     </div>
     <div class="research-copy">
       <h2>Nuclear Astrophysics</h2>
