@@ -122,6 +122,8 @@ nav: false
 /* Element-origins figure in the hero: light and dark versions follow the site theme */
 .join-us-page .ju-hero .ju-hero-media figure.ju-origins { background:transparent; }
 .join-us-page .ju-origins a { display:block; }
+.join-us-page .ju-origins a { padding:14px 14px 4px; }
+@media(min-width:821px) { .join-us-page .ju-hero { grid-template-columns:minmax(0,1fr) minmax(0,1fr); } }
 html[data-theme="dark"] .join-us-page .ju-only-light { display:none; }
 html:not([data-theme="dark"]) .join-us-page .ju-only-dark { display:none; }
 
