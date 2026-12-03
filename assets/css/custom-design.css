@@ -536,3 +536,13 @@ html[data-theme="dark"] .post article .publications h2.bibliography {
 @media(max-width:575.98px) {
   .post article .pub-tabs > .pub-tab { font-size:.9375rem; }
 }
+/* Three-column layout for skills and training */
+.join-us-page #skills .ju-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 768px) {
+  .join-us-page #skills .ju-grid {
+    grid-template-columns: 1fr;
+  }
+}
