@@ -558,3 +558,39 @@ html[data-theme="dark"] .post article .publications h2.bibliography {
 figcaption {
   text-align: center;
 }
+
+/* Decorative nuclear landscape — schematic, not evaluated nuclide data. */
+:root {
+  --nuclear-landscape-image: url("../img/nuclear-landscape-light.svg");
+  --nuclear-landscape-opacity: 0.16;
+}
+html[data-theme="dark"] {
+  --nuclear-landscape-image: url("../img/nuclear-landscape-dark.svg");
+  --nuclear-landscape-opacity: 0.22;
+}
+body {
+  isolation: isolate;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: var(--nuclear-landscape-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  opacity: var(--nuclear-landscape-opacity);
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 12%, transparent 32%, transparent 68%, #000 88%, #000 100%);
+  mask-image: linear-gradient(90deg, #000 0%, #000 12%, transparent 32%, transparent 68%, #000 88%, #000 100%);
+}
+@media (max-width: 1100px) {
+  body::before {
+    -webkit-mask-image: linear-gradient(90deg, #000 0%, transparent 18%, transparent 82%, #000 100%);
+    mask-image: linear-gradient(90deg, #000 0%, transparent 18%, transparent 82%, #000 100%);
+  }
+}
+@media (max-width: 720px), print {
+  body::before { display: none; }
+}
