@@ -309,6 +309,7 @@ html[data-theme="dark"] {
 <div class="home-interests" hidden></div>
 <div class="home-quick-links" hidden></div>
 
+{% comment %}
 <section class="home-section">
   <div class="home-section-header">
     <h2>research highlights</h2>
@@ -420,7 +421,7 @@ html[data-theme="dark"] {
       {% endif %}
       <h5>Constraining the Triple-Alpha Reaction Rate</h5>
       <p>
-        Using <i>R</i>-matrix modeling of &alpha;+&alpha; scattering and <sup>8</sup>Be(&alpha;,&gamma;)<sup>12</sup>C capture to establish new limits on the triple-alpha reaction rate that governs carbon production during stellar helium burning.
+        Using <i>R</i>-matrix modelling of &alpha;+&alpha; scattering and <sup>8</sup>Be(&alpha;,&gamma;)<sup>12</sup>C capture to establish new limits on the triple-alpha reaction rate that governs carbon production during stellar helium burning.
       </p>
       <div class="research-card-links">
         <a href="https://doi.org/10.1016/j.physletb.2025.139621">Featured publication &rarr;</a>
@@ -428,6 +429,7 @@ html[data-theme="dark"] {
     </div>
   </div>
 </section>
+{% endcomment %}
 
 <section class="home-section">
   <div class="home-section-header">
