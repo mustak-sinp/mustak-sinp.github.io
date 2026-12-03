@@ -107,7 +107,7 @@ nav_order: 2
 </style>
 
 
-<p class="research-landing-intro">Our research lies at the interface of nuclear physics and astrophysics. We study the nuclear reactions that shape the evolution of stars and the origin of the elements, and explore the structure and reaction dynamics of exotic atomic nuclei. By combining accelerator-based experiments with nuclear reaction modelling, we aim to connect the physics of atomic nuclei with some of the fundamental questions about the Universe.</p>
+<p class="research-landing-intro">Our research lies at the interface of nuclear physics and astrophysics. We perform experiments at leading national and international accelerator facilities to investigate the nuclear reactions that govern stellar evolution and the origin of the chemical elements. We also explore the structure and reaction dynamics of atomic nuclei, with particular emphasis on weakly bound nuclei and nuclear clustering.</p>
 
 <div class="research-landing-rows">
 
