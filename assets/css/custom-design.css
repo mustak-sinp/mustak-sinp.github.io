@@ -556,3 +556,7 @@ html[data-theme="dark"] .post article .publications h2.bibliography {
 .join-us-page .ju-facility-card h4 a:focus-visible {
   text-decoration: underline;
 }
+/* Consistent figure caption alignment across the website */
+figcaption {
+  text-align: center;
+}
