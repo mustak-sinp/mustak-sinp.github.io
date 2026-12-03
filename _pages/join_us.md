@@ -166,7 +166,7 @@ html:not([data-theme="dark"]) .join-us-page .ju-only-dark { display:none; }
 <figure class="ju-origins">
 <a class="ju-only-light" href="{{ '/assets/img/research/element-origins-light.svg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/research/element-origins-light.svg' | relative_url }}" decoding="async" alt="Where the elements come from: the Big Bang makes hydrogen, helium and some lithium; stars fuse elements up to iron; explosions and neutron-star mergers make the heaviest elements"></a>
 <a class="ju-only-dark" href="{{ '/assets/img/research/element-origins-dark.svg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/research/element-origins-dark.svg' | relative_url }}" decoding="async" alt="Where the elements come from: the Big Bang makes hydrogen, helium and some lithium; stars fuse elements up to iron; explosions and neutron-star mergers make the heaviest elements"></a>
-<figcaption>Where the elements come from, and the reactions our group studies. Click to enlarge.</figcaption>
+<figcaption>Where the elements come from, and the reactions we studied.</figcaption>
 </figure>
 </div>
 </section>
