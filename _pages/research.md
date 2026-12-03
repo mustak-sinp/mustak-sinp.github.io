@@ -117,7 +117,7 @@ nav_order: 2
     </div>
     <div class="research-copy">
       <h2>Nuclear Astrophysics</h2>
-      <p>From the first light elements formed after the Big Bang to the nuclear reactions that power stars. We combine accelerator experiments and R-matrix modelling to investigate stellar nucleosynthesis and astrophysical weak interactions.</p>
+      <p>From the first light elements formed after the Big Bang to the nuclear reactions that power stars. We perform experiments at accelerator facilities to measure nuclear reaction cross sections of astrophysical importance using both direct and indirect techniques.</p>
       <span class="research-cta">Explore nuclear astrophysics <span aria-hidden="true">&rarr;</span></span>
     </div>
     <span class="research-chevron" aria-hidden="true">&rsaquo;</span>
@@ -129,7 +129,7 @@ nav_order: 2
     </div>
     <div class="research-copy">
       <h2>Nuclear Structure</h2>
-      <p>How do exotic nuclei behave? We investigate weakly bound radioactive nuclei, scattering and breakup mechanisms, and alpha clustering in light nuclei.</p>
+      <p>How do exotic nuclei behave? We investigate weakly bound nuclei, scattering and breakup mechanisms, and clustering phenomenon.</p>
       <span class="research-cta">Explore nuclear structure <span aria-hidden="true">&rarr;</span></span>
     </div>
     <span class="research-chevron" aria-hidden="true">&rsaquo;</span>
@@ -141,7 +141,7 @@ nav_order: 2
     </div>
     <div class="research-copy">
       <h2>Join Us</h2>
-      <p>Discover what it is like to pursue research in our group: hands-on accelerator experiments, detector development, scientific programming, simulations and nuclear reaction modelling.</p>
+      <p>Discover what it is like to pursue research in our group: hands-on experiments at accelerator facilities, planning and designing experimental setup, analysis of nuclear reaction data, Monte Carlo simulations and nuclear reaction modelling.</p>
       <span class="research-cta">Explore student research <span aria-hidden="true">&rarr;</span></span>
     </div>
     <span class="research-chevron" aria-hidden="true">&rsaquo;</span>
