@@ -544,3 +544,13 @@ html[data-theme="dark"] .post article .publications h2.bibliography {
     grid-template-columns: 1fr;
   }
 }
+/* Clickable research facility headings */
+.join-us-page .ju-facility-card h4 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.join-us-page .ju-facility-card h4 a:hover,
+.join-us-page .ju-facility-card h4 a:focus-visible {
+  text-decoration: underline;
+}
