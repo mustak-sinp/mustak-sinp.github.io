@@ -119,6 +119,20 @@ nav: false
 .join-us-page .ju-facility-card h4 a:focus-visible {
   text-decoration: underline;
 }
+/* Element-origins figure in the hero: light and dark versions follow the site theme */
+.join-us-page .ju-hero .ju-hero-media figure.ju-origins { background:transparent; }
+.join-us-page .ju-origins a { display:block; }
+html[data-theme="dark"] .join-us-page .ju-only-light { display:none; }
+html:not([data-theme="dark"]) .join-us-page .ju-only-dark { display:none; }
+
+/* "Turn your results into new physics": two photos side by side, text beside them */
+.join-us-page .ju-card.ju-wide.ju-photo-row.ju-two-photos { grid-template-columns:minmax(0,1.4fr) minmax(0,1fr); }
+.join-us-page .ju-photo-duo { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; align-items:start; min-width:0; }
+.join-us-page .ju-photo-duo .ju-photo { margin:0; min-width:0; }
+.join-us-page .ju-photo-duo .ju-photo img { aspect-ratio:4/3; object-fit:cover; object-position:center; }
+@media(max-width:820px) { .join-us-page .ju-card.ju-wide.ju-photo-row.ju-two-photos { grid-template-columns:minmax(0,1fr); gap:14px; } }
+@media(max-width:480px) { .join-us-page .ju-photo-duo { grid-template-columns:minmax(0,1fr); } }
+
 /* Centre all figure captions */
 .join-us-page figcaption,
 .join-us-page .ju-facility-caption {
@@ -149,7 +163,11 @@ nav: false
   experimental nuclear physics and nuclear astrophysics.</p>
 <div class="ju-actions"><a class="ju-action primary" href="{{ '/opportunities/' | relative_url }}">Current opportunities →</a><a class="ju-action" href="{{ '/contact/' | relative_url }}">Get in touch</a></div></div>
 <div class="ju-hero-media">
-<figure><img src="{{ '/assets/img/join_us/data_analysis.png' | relative_url }}" decoding="async" alt="Researcher working at a multi-screen experimental workstation"><figcaption>Monitoring experimental conditions and analysing data.</figcaption></figure>
+<figure class="ju-origins">
+<a class="ju-only-light" href="{{ '/assets/img/join_us/element-origins-light.svg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/join_us/element-origins-light.svg' | relative_url }}" decoding="async" alt="Where the elements come from: the Big Bang makes hydrogen, helium and some lithium; stars fuse elements up to iron; explosions and neutron-star mergers make the heaviest elements"></a>
+<a class="ju-only-dark" href="{{ '/assets/img/join_us/element-origins-dark.svg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/join_us/element-origins-dark.svg' | relative_url }}" decoding="async" alt="Where the elements come from: the Big Bang makes hydrogen, helium and some lithium; stars fuse elements up to iron; explosions and neutron-star mergers make the heaviest elements"></a>
+<figcaption>Where the elements come from, and the reactions our group studies. Click to enlarge.</figcaption>
+</figure>
 </div>
 </section>
 <section class="ju-section" id="student-research"><h2>What will you do as a researcher?</h2>
@@ -159,7 +177,7 @@ nav: false
 <div class="ju-card"><figure class="ju-photo"><img src="{{ '/assets/img/join_us/accelerator_experiment.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Experimental chamber, electronics racks and beamline instrumentation"><figcaption>Experimental setup during accelerator-based research.</figcaption></figure><h3>Perform accelerator experiments</h3><p>Prepare experimental setups, prepare targets for reactions, take data during beamtime, develop analysis pipeline. </p></div>
 <div class="ju-card"><figure class="ju-photo ju-contain"><img src="{{ '/assets/img/join_us/simulation.png' | relative_url }}" loading="lazy" decoding="async" alt="NPTool simulation interface showing detector geometry and particle trajectories"><figcaption>Detector geometry and particle tracking in NPTool.</figcaption></figure><h3>Simulate experiments and reactions</h3><p>Use Monte Carlo simulations to understand detector response, optimize experimental setup geometries and estimate detection efficiencies.</p></div>
 <div class="ju-card"><figure class="ju-photo ju-contain ju-data-plot"><img src="{{ '/assets/img/join_us/dE_E.png' | relative_url }}" loading="lazy" decoding="async" alt="Delta E versus E particle-identification spectrum with proton, deuteron, helium-3 and alpha-particle bands"><figcaption>Particle identification using a ΔE–E spectrum.</figcaption></figure><h3>Extract physics from data</h3><p>Analyse data, extract cross sections and reaction rates, investigate reaction mechanisms.</p></div>
-<div class="ju-card ju-wide ju-photo-row"><figure class="ju-photo"><img src="{{ '/assets/img/join_us/scientific_communication.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Scientific meeting auditorium with a presentation about ISOLDE target production"><figcaption>Scientific exchange at an ISOLDE meeting.</figcaption></figure><div><h3>Interpret and communicate your results</h3><p>Perform nuclear reaction measurements in lab  to answer questions in nuclear structure and astrophysics. Develop scientific writing and presentation skills through collaborative discussions, conferences and contributions to publications, as appropriate to your project.</p></div></div>
+<div class="ju-card ju-wide ju-photo-row ju-two-photos"><div class="ju-photo-duo"><figure class="ju-photo"><img src="{{ '/assets/img/join_us/data_analysis.png' | relative_url }}" loading="lazy" decoding="async" alt="Researcher working at a multi-screen experimental workstation"><figcaption>Monitoring experiments and analysing data.</figcaption></figure><figure class="ju-photo"><img src="{{ '/assets/img/join_us/scientific_communication.jpg' | relative_url }}" loading="lazy" decoding="async" alt="Scientific meeting auditorium with a presentation about ISOLDE target production"><figcaption>Scientific exchange at an ISOLDE meeting.</figcaption></figure></div><div><h3>Sharing results through conferences and papers</h3><p>Connect your measurements to open questions in nuclear structure and astrophysics, and see where they fit in the bigger picture. Build your scientific writing and presentation skills through group discussions, conferences and publications, as suited to your project.</p></div></div>
 </div></section>
 <section class="ju-section" id="skills"><h2>Skills and training</h2><p class="ju-lead">Depending on the research project, you will gain experience in both experimental and computational methods.</p>
 <div class="ju-grid">
