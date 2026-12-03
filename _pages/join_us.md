@@ -168,7 +168,8 @@ nav: false
 </section>
 <section class="ju-section" id="how-to-join"><div class="ju-cta"><h2>Who are we looking for?</h2><p>I welcome students who are enthusiastic about physics, curious about nature and willing to learn. Prior experience in nuclear physics experiments is not essential, a strong foundation in physics and an interest in experimental or computational research are valuable starting points.</p><p>If you are interested in pursuing a Ph.D. or a student research project, please get in touch to discuss your interests and possible projects. Formal admissions and eligibility follow the applicable SINP procedures.</p><div class="ju-actions"><a class="ju-action primary" href="{{ '/opportunities/' | relative_url }}">Explore research opportunities →</a><a class="ju-action" href="{{ '/contact/' | relative_url }}">Contact me</a></div></div></section>
 </div>
-/* Consistent figure caption alignment across the website */
-figcaption {
+/* Centre all figure captions */
+.join-us-page figcaption,
+.join-us-page .ju-facility-caption {
   text-align: center;
 }
