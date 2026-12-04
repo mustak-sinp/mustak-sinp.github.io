@@ -33,11 +33,11 @@ nav: false
   </div>
 </div>
 
-<h2>Seminar invitation</h2>
+<h2>Abstract</h2>
 
 <figure style="max-width: 550px; margin: 0 auto 1.5rem; text-align: center;">
   <a href="{{ '/assets/img/outreach/BI_invitation_2025.png' | relative_url }}" target="_blank" rel="noopener noreferrer">
-    <img src="{{ '/assets/img/outreach/BI_invitation_2025.png' | relative_url }}" alt="Seminar invitation — Seminar at Bose Institute" class="img-fluid rounded" style="width: 100%; height: auto;" loading="lazy">
+    <img src="{{ '/assets/img/outreach/BI_invitation_2025.png' | relative_url }}" alt="Abstract — Seminar at Bose Institute" class="img-fluid rounded" style="width: 100%; height: auto;" loading="lazy">
   </a>
   <figcaption class="text-muted mt-2">Click the image to view it at full resolution.</figcaption>
 </figure>
