@@ -82,7 +82,7 @@ html[data-theme="dark"] .na-page { --na-accent:var(--design-accent,#2698ba); --n
 
 <div class="na-page" id="na-page">
 <a class="na-back" href="{{ '/research/' | relative_url }}">&larr; All research areas</a>
-<p class="na-intro">Our research involves performing nuclear physics experiments at national and international facilities, to study nuclear reactions of astrophysical importance. These measurements help us understand the origin of the chemical elements, the evolution of stars, and the weak-interaction processes that shape stellar explosions and neutron stars.</p>
+<p class="na-intro">Our research involves performing nuclear physics experiments at national and international accelerator facilities, to study nuclear reactions of astrophysical importance. These measurements help us understand the origin of the chemical elements, the evolution of stars, and the weak-interaction processes that shape stellar explosions and neutron stars.</p>
 <div class="na-tabs" role="tablist" aria-label="Nuclear astrophysics research themes">
 <button type="button" class="na-tab" role="tab" id="na-tab-bbn" aria-controls="bbn" aria-selected="true" tabindex="0">Big Bang Nucleosynthesis and the Cosmological Lithium Problem</button>
 <button type="button" class="na-tab" role="tab" id="na-tab-stellar-nucleosynthesis" aria-controls="stellar-nucleosynthesis" aria-selected="false" tabindex="-1">Stellar Nucleosynthesis</button>
