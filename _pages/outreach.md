@@ -41,7 +41,7 @@ From the structure of atomic nuclei to the origin of the chemical elements, nucl
 <span class="conf-date">January 7, 2025</span>
 <div class="conf-contrib"><em>Invited talk:</em> Nuclear Astrophysics with Charge-Exchange Reactions at FRIB</div>
 <div class="outreach-media-links" style="margin: 0.65rem 0 0.35rem;">
-  <a href="{{ '/outreach/bi-seminar-2025/' | relative_url }}" style="display: inline-block; padding: 0.28rem 0.7rem; margin: 0 0.35rem 0.35rem 0; border: 1px solid var(--global-theme-color, #b509ac); border-radius: 5px; color: var(--global-theme-color, #b509ac); text-decoration: none; font-size: 0.88rem; line-height: 1.4; white-space: nowrap;">View photos &amp; invitation &#8594;</a>
+  <a href="{{ '/outreach/bi-seminar-2025/' | relative_url }}" style="display: inline-block; padding: 0.28rem 0.7rem; margin: 0 0.35rem 0.35rem 0; border: 1px solid var(--global-theme-color, #b509ac); border-radius: 5px; color: var(--global-theme-color, #b509ac); text-decoration: none; font-size: 0.88rem; line-height: 1.4; white-space: nowrap;">View photos &amp; abstract &#8594;</a>
 </div>
 </li>
 <li>
