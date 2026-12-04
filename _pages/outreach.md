@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /outreach/
-title: "Seminars & Outreach"
+title: "seminars & outreach"
 description: Invited seminars, research talks and science outreach.
 nav: true
 nav_order: 4.2
