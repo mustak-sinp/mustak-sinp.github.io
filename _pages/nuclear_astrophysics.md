@@ -143,7 +143,7 @@ html[data-theme="dark"] .na-page { --na-accent:var(--design-accent,#2698ba); --n
 {% assign na_image = site.static_files | where: "path", "/assets/img/nuclear_astrophysics/expt_setup_7Bedp.jpg" | first %}{% if na_image %}
 <img src="{{ '/assets/img/nuclear_astrophysics/expt_setup_7Bedp.jpg' | relative_url }}" alt="Silicon charged-particle detector setup inside the scattering chamber at HIE-ISOLDE" loading="lazy" decoding="async">
 {% else %}<div class="na-placeholder"><strong>Silicon charged-particle detector setup inside the scattering chamber at HIE-ISOLDE</strong><span>Figure not yet available</span></div>{% endif %}
-<figcaption>Experimental detector setup used for the <sup>7</sup>Be + d measurements at HIE-ISOLDE, CERN.</figcaption>
+<figcaption>Experimental setup used for the <sup>7</sup>Be + d measurements at HIE-ISOLDE, CERN.</figcaption>
 </figure>
 <figure class="na-figure">
 {% assign na_image = site.static_files | where: "path", "/assets/img/research/lithium_problem.png" | first %}{% if na_image %}
