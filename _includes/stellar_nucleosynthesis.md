@@ -42,12 +42,12 @@
 {% assign na_image = site.static_files | where: "path", "/assets/img/research_page/ne22_pgamma.png" | first %}{% if na_image %}
 <img alt="Reaction rate and uncertainty band" decoding="async" loading="lazy" src="{{ '/assets/img/research_page/ne22_pgamma.png' | relative_url }}"/>
 <figcaption>Reaction rate and uncertainty band.</figcaption>
-{% else %}<div class="na-placeholder"><strong>Reaction rate and uncertainty band</strong><span>Figure not yet available</span></div>{% endif %}
+{% else %}<div class="na-placeholder"><strong>(a) Contributions of individual resonances and direct capture to the <sup>22</sup>Ne(p,γ)<sup>23</sup>Na rate, relative to STARLIB 2013. (b) Total rate compared with Williams et al. (2020). Sk M. Ali et al., Phys. Rev. C 109, 045809 (2024).</strong><span>Figure not yet available</span></div>{% endif %}
 </figure></div></section>
 <section class="topic" id="ne22-alpha"><h3>Neutron sources for the s-process</h3><div class="reaction"><sup>22</sup>Ne(α,n)<sup>25</sup>Mg   and   <sup>22</sup>Ne(α,γ)<sup>26</sup>Mg</div><div class="topic-grid"><div><p>The <sup>22</sup>Ne(α,n)<sup>25</sup>Mg reaction supplies neutrons for the slow neutron-capture process in massive stars and AGB stars. Its competing radiative-capture channel affects the number of neutrons available for nucleosynthesis.</p><p>We performed <i>R</i>-matrix analyses of both reaction channels to investigate the resonance contributions and determine their reaction rates over astrophysically relevant temperatures.</p><div class="references"><a class="paper" href="https://doi.org/10.1088/1361-6471/ad99ec" rel="noopener noreferrer" target="_blank">J. Phys. G <b>52</b>, 025201 (2025) <span aria-hidden="true">↗</span></a></div></div><figure class="na-stellar-figure">
 {% assign na_image = site.static_files | where: "path", "/assets/img/research_page/ne22_alpha.png" | first %}{% if na_image %}
 <img alt="Competing α-induced reaction rates" decoding="async" loading="lazy" src="{{ '/assets/img/research_page/ne22_alpha.png' | relative_url }}"/>
-<figcaption>Competing α-induced reaction rates.</figcaption>
+<figcaption>R-matrix fit to the measured <sup>22</sup>Ne(α,n)<sup>25</sup>Mg cross section (Jaeger et al., 2001), with and without experimental resolution; the inset shows the 11.319 and 11.328 MeV resonances. R. Santra, S. Roy and Sk M. Ali, J. Phys. G 52, 025201 (2025).</figcaption>
 {% else %}<div class="na-placeholder"><strong>Competing α-induced reaction rates</strong><span>Figure not yet available</span></div>{% endif %}
 </figure></div></section>
 </section>
