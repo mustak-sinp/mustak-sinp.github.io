@@ -158,7 +158,7 @@ html[data-theme="dark"] .na-page { --na-accent:var(--design-accent,#2698ba); --n
 </div>
 <div class="na-publication-section">
 <h3 class="na-subsection">Related publications</h3>
-<ul class="na-links"><li><a href="https://doi.org/10.1103/PhysRevLett.128.252701">Resonance Excitations in <sup>7</sup>Be(d,p)<sup>8</sup>Be* to Address the Cosmological Lithium Problem</a><br><i>Phys. Rev. Lett.</i> <b>128</b>, 252701 (2022).</li><li><a href="https://doi.org/10.1016/j.physletb.2024.138673">Study of the <sup>7</sup>Be(d,<sup>3</sup>He)<sup>6</sup>Li* reaction at 5 MeV/u</a><br><i>Phys. Lett. B</i> <b>853</b>, 138673 (2024).</li></ul>
+<ul class="na-links"><li><a href="https://doi.org/10.1103/PhysRevLett.128.252701"><i>et al.</i>, Resonance Excitations in <sup>7</sup>Be(d,p)<sup>8</sup>Be* to Address the Cosmological Lithium Problem</a><br><i>Phys. Rev. Lett.</i> <b>128</b>, 252701 (2022).</li><li><a href="https://doi.org/10.1016/j.physletb.2024.138673"><i>et al.</i>, Study of the <sup>7</sup>Be(d,<sup>3</sup>He)<sup>6</sup>Li* reaction at 5 MeV/u</a><br><i>Phys. Lett. B</i> <b>853</b>, 138673 (2024).</li></ul>
 <div class="na-recognition"><p><strong>CERN scientific highlight</strong></p><p>This investigation of the cosmological lithium problem was featured among CERN's ten scientific highlights marking a decade of HIE-ISOLDE. <a href="https://home.cern/hie-isolde-10-years-10-highlights/" target="_blank" rel="noopener noreferrer">Read the CERN article &rarr;</a></p></div>
 </div>
 </section>
