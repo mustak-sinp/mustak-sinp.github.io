@@ -22,18 +22,24 @@ My teaching and mentoring activities include postgraduate courses, laboratory de
 <strong>2025 Nuclear Science Summer School (NS<sup>3</sup>)</strong><br>
 <span class="conf-venue">Facility for Rare Isotope Beams (FRIB), Michigan State University, East Lansing, Michigan, USA</span><br>
 <span class="conf-date">May 11–17, 2025</span>
+{% comment %}  
 <div class="conf-contrib">Coordinated and assisted the session titled “Detection with Scintillators”.</div>
+{% endcomment %}  
 </li>
 <li>
 <strong>Ph.D. Coursework at the Nuclear Physics Lab</strong><br>
 <span class="conf-venue">Bose Institute, Kolkata, India</span><br>
 <span class="conf-date">August 2022</span>
+{% comment %}   
 <div class="conf-contrib">Mentored Ph.D. coursework students and conducted demonstrations on Monte Carlo simulations using NPTool and calibration of silicon detectors.</div>
+{% endcomment %}    
 </li>
 <li>
 <strong>Bose Institute Summer School</strong><br>
 <span class="conf-venue">Bose Institute, Kolkata, India</span><br>
 <span class="conf-date">August 2018</span>
+{% comment %}     
 <div class="conf-contrib">Assisted participants at the Nuclear Physics Lab and offered guidance on nuclear physics tools such as LISE++ and NPTool.</div>
+{% endcomment %}     
 </li>
 </ul>
