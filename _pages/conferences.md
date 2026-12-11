@@ -17,6 +17,13 @@ nav_order: 4
 </style>
 
 <ul class="conf-list">
+  
+<li>
+<strong><a href="{{ '/conferences/dae2026/' | relative_url }}">70th DAE-BRNS Symposium on Nuclear Physics</a></strong><br>
+<span class="conf-venue">Bharathiar University, Coimbatore, Tamil Nadu, India</span><br>
+<span class="conf-date">December 7–11, 2026</span>
+<div class="conf-contrib"><em>Invited Talk:</em> Nuclear Astrophysics with Charge-Exchange Reactions: From Giant Resonances to Neutron Stars</div>
+</li>
 
 <li>
 <strong><a href="https://sites.google.com/view/spagcons2026/home" target="_blank">Symposium on Particle–Gamma Coincidence Techniques in Nuclear Science (SPaGCoNS 2026)</a></strong><br>
