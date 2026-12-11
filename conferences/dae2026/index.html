@@ -22,32 +22,108 @@
 </style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=f0b101217084a90093badfe99ff9a7d1"> <link rel="canonical" href="https://mustak-sinp.github.io/conferences/dae2026/"> <script src="/assets/js/theme.js?v=2760d7414bd608e99141c7b072361635"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
   </script> <link rel="stylesheet" href="/assets/css/custom-design.css?v=3cef013100f1"> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Sk Mustak</span> Ali </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">research </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item active"> <a class="nav-link" href="/conferences/">conferences <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/outreach/">seminars &amp; outreach </a> </li> <li class="nav-item "> <a class="nav-link" href="/news/">news </a> </li> <li class="nav-item "> <a class="nav-link" href="/resources/">resources </a> </li> <li class="nav-item "> <a class="nav-link" href="/contact/">contact </a> </li> <li class="nav-item "> <a class="nav-link" href="/opportunities/">opportunities </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">70th DAE-BRNS Symposium on Nuclear Physics</h1> <p class="post-description">Bharathiar University, Coimbatore, India | December 7–11, 2026</p> </header> <article> <style>
+.dae-back {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.dae-talk-title {
+  margin-top: 1.2rem;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
 .dae-gallery {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.2rem;
-  margin-top: 1.5rem;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 1.8rem;
+  align-items: start;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
 }
-.dae-gallery figure { margin: 0; min-width: 0; }
-.dae-gallery figure:first-child { grid-column: 1 / -1; }
+
+.dae-gallery h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.dae-gallery figure {
+  margin: 0 0 1.2rem;
+  min-width: 0;
+}
+
 .dae-gallery img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 8px;
-  transition: opacity 0.2s ease;
+  border-radius: 7px;
+  border: 1px solid var(--global-divider-color);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: box-shadow 0.2s ease, opacity 0.2s ease;
 }
-.dae-gallery img:hover { opacity: 0.9; }
+
+.dae-gallery img:hover {
+  opacity: 0.95;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.16);
+}
+
 .dae-gallery figcaption {
   text-align: center;
   font-size: 0.85rem;
   color: var(--global-text-color-light);
-  margin-top: 0.5rem;
+  margin-top: 0.6rem;
+  line-height: 1.5;
 }
-@media (max-width: 576px) {
-  .dae-gallery { grid-template-columns: 1fr; }
+
+.dae-poster,
+.dae-photos {
+  min-width: 0;
 }
-</style> <p><a href="/conferences/">← Back to conferences</a></p> <h3 style="margin-top: 1.5rem;">Nuclear Astrophysics with Charge-Exchange Reactions: From Giant Resonances to Neutron Stars</h3> <p> <strong>Venue:</strong> <a href="https://b-u.ac.in/" target="_blank" rel="noopener noreferrer">Bharathiar University</a>, Coimbatore, Tamil Nadu, India<br> <strong>Date:</strong> December 7–11, 2026 </p> <p>The talk focused on charge-exchange reactions as probes of isovector nuclear excitations and their applications in nuclear astrophysics, including electron-capture rates relevant to Urca cooling in neutron star crusts. Experimental studies at FRIB using the S800 magnetic spectrograph, GRETINA and the Active Target Time Projection Chamber (AT-TPC) were discussed.</p> <h3>Photographs</h3> <div class="dae-gallery"> <figure> <a href="/assets/img/conferences/DAE2026/DAE_2026_experimental.jpeg" target="_blank" rel="noopener noreferrer"> <img src="/assets/img/conferences/DAE2026/DAE_2026_experimental.jpeg" alt="Presentation of the S800 and GRETINA experimental setup" loading="lazy"> </a> <figcaption>Experimental setup: S800 magnetic spectrograph and GRETINA.</figcaption> </figure> <figure> <a href="/assets/img/conferences/DAE2026/DAE_2026_results_12C_12B.jpeg" target="_blank" rel="noopener noreferrer"> <img src="/assets/img/conferences/DAE2026/DAE_2026_results_12C_12B.jpeg" alt="Isovector transitions in the carbon-12 and boron-12 system" loading="lazy"> </a> <figcaption>Isovector transitions in the <sup>12</sup>C–<sup>12</sup>B system.</figcaption> </figure> <figure> <a href="/assets/img/conferences/DAE2026/DAE_2026_results_33Al_33Mg.jpeg" target="_blank" rel="noopener noreferrer"> <img src="/assets/img/conferences/DAE2026/DAE_2026_results_33Al_33Mg.jpeg" alt="Charge-exchange studies of neutron-rich nuclei" loading="lazy"> </a> <figcaption>Charge-exchange studies of neutron-rich nuclei.</figcaption> </figure> </div> <h2>Conference poster</h2> <figure style="max-width: 480px; margin: 1.5rem auto; text-align: center;"> <a href="/assets/img/conferences/DAE2026/DAE_2026_poster.jpeg" target="_blank" rel="noopener noreferrer"> <img src="/assets/img/conferences/DAE2026/DAE_2026_poster.jpeg" alt="Official poster of the 70th DAE Symposium on Nuclear Physics" loading="lazy" style="width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--global-divider-color); box-shadow: 0 3px 12px rgba(0,0,0,0.10);"> </a> <figcaption style="margin-top: 0.7rem; font-size: 0.85rem; color: var(--global-text-color-light);"> Official poster of the 70th DAE Symposium on Nuclear Physics. <br>Click on the poster to view it in full resolution. </figcaption> </figure> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Sk Mustak Ali. Last updated: December 11, 2026. </div> </footer> <script>
+
+.dae-photos figure:last-child {
+  margin-bottom: 0;
+}
+
+.dae-image-note {
+  font-size: 0.8rem;
+  color: var(--global-text-color-light);
+  text-align: center;
+  margin-top: 0.8rem;
+}
+
+.dae-talk-label {
+  display: inline-block;
+  color: var(--global-theme-color);
+  background: rgba(181, 9, 172, 0.07);
+  padding: 0.3rem 0.65rem;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+@media (max-width: 767px) {
+  .dae-gallery {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .dae-poster {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .dae-talk-title {
+    font-size: 1.25rem;
+  }
+}
+</style> <p><a class="dae-back" href="/conferences/">← Back to conferences</a></p> <div> <span class="dae-talk-label">Invited Talk</span> </div> <h3 class="dae-talk-title"> Nuclear Astrophysics with Charge-Exchange Reactions: From Giant Resonances to Neutron Stars </h3> <p> <strong>Venue:</strong> <a href="https://b-u.ac.in/" target="_blank" rel="noopener noreferrer">Bharathiar University</a>, Coimbatore, Tamil Nadu, India<br> <strong>Date:</strong> December 7–11, 2026 </p> <p> The talk focused on charge-exchange reactions as probes of isovector nuclear excitations and their applications in nuclear astrophysics, including electron-capture rates relevant to Urca cooling in neutron star crusts. Experimental studies at FRIB using the S800 magnetic spectrograph, GRETINA and the Active Target Time Projection Chamber (AT-TPC) were discussed. </p> <hr> <div class="dae-gallery"> <div class="dae-poster"> <h3>Conference poster</h3> <figure> <a href="/assets/img/conferences/DAE2026/DAE_2026_poster.jpeg" target="_blank" rel="noopener noreferrer"> <img src="/assets/img/conferences/DAE2026/DAE_2026_poster.jpeg" alt="Official poster of the 70th DAE-BRNS Symposium on Nuclear Physics" loading="lazy"> </a> <figcaption> Official poster of the 70th DAE-BRNS Symposium on Nuclear Physics. </figcaption> </figure> <p class="dae-image-note"> Click on the poster to view it in full resolution. </p> </div> <div class="dae-photos"> <h3>Presentation photographs</h3> <figure> <a href="/assets/img/conferences/DAE2026/DAE_2026_experimental.jpeg" target="_blank" rel="noopener noreferrer"> <img src="/assets/img/conferences/DAE2026/DAE_2026_experimental.jpeg" alt="Presentation of the S800 and GRETINA experimental setup" loading="lazy"> </a> <figcaption> Experimental setup: S800 magnetic spectrograph and GRETINA. </figcaption> </figure> <figure> <a href="/assets/img/conferences/DAE2026/DAE_2026_results_12C_12B.jpeg" target="_blank" rel="noopener noreferrer"> <img src="/assets/img/conferences/DAE2026/DAE_2026_results_12C_12B.jpeg" alt="Isovector transitions in the carbon-12 and boron-12 system" loading="lazy"> </a> <figcaption> Isovector transitions in the <sup>12</sup>C–<sup>12</sup>B system. </figcaption> </figure> <figure> <a href="/assets/img/conferences/DAE2026/DAE_2026_results_33Al_33Mg.jpeg" target="_blank" rel="noopener noreferrer"> <img src="/assets/img/conferences/DAE2026/DAE_2026_results_33Al_33Mg.jpeg" alt="Charge-exchange studies of neutron-rich nuclei" loading="lazy"> </a> <figcaption> Charge-exchange studies of neutron-rich nuclei. </figcaption> </figure> <p class="dae-image-note"> Click on any photograph to view it in full resolution. </p> </div> </div> <hr> <p><a class="dae-back" href="/conferences/">← Back to conferences</a></p> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Sk Mustak Ali. Last updated: December 11, 2026. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
