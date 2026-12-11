@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-<a href="{{ '/conferences/dae2026/' | relative_url }}" style="font-weight: 700;">Invited talk at the 70th DAE-BRNS Symposium on Nuclear Physics, Bharathiar University</a>
+<a href="{{ '/conferences/dae2026/' | relative_url }}" style="font-weight: 700;">Invited talk at the 70th DAE-BRNS Symposium on Nuclear Physics </a>
