@@ -66,12 +66,14 @@ nav_order: 4
 <div class="conf-award">Received award for best oral presentation</div>
 </li>
 
+
 <li>
-<strong><a href="https://indico.cern.ch/event/820113/" target="_blank">Astrophysics with Radioactive Isotopes (AwRI)</a></strong><br>
+<strong><a href="{{ '/conferences/awri2022/' | relative_url }}">Astrophysics with Radioactive Isotopes (AwRI)</a></strong><br>
 <span class="conf-venue">Budapest, Hungary</span><br>
 <span class="conf-date">June 12–17, 2022</span>
 <div class="conf-contrib"><em>Talk:</em> Measurement of (d,p) and (d,<sup>3</sup>He) reactions with <sup>7</sup>Be in the context of Li anomaly</div>
 </li>
+
 
 <li>
 <strong><a href="https://www.iop.org/events/iop-nuclear-physics-conference-2022" target="_blank">UK Nuclear Physics Conference 2022</a></strong><br>
