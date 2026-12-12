@@ -25,12 +25,14 @@ nav_order: 4
 <div class="conf-contrib"><em>Invited Talk:</em> Nuclear Astrophysics with Charge-Exchange Reactions: From Giant Resonances to Neutron Stars</div>
 </li>
 
+
 <li>
-<strong><a href="https://sites.google.com/view/spagcons2026/home" target="_blank">Symposium on Particle–Gamma Coincidence Techniques in Nuclear Science (SPaGCoNS 2026)</a></strong><br>
+<strong><a href="{{ '/conferences/spagcons2026/' | relative_url }}">Symposium on Particle–Gamma Coincidence Techniques in Nuclear Science (SPaGCoNS 2026)</a></strong><br>
 <span class="conf-venue">IIT ISM Dhanbad, Jharkhand, India</span><br>
 <span class="conf-date">July 13–15, 2026</span>
 <div class="conf-contrib"><em>Invited Talk:</em> The (<sup>10</sup>Be,<sup>10</sup>B+γ) Charge-Exchange Reaction as a Probe of Isovector Excitations</div>
 </li>
+
 
 <li>
 <strong><a href="https://sites.google.com/tamu.edu/astrae/home" target="_blank"> Mini-School on Astrophysical Reactions</a></strong><br>
