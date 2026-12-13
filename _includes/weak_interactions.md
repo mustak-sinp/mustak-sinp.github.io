@@ -41,6 +41,19 @@
   font-size: 20px;
   margin: 20px 0;
 }
+.na-page #weak-interactions .wi-credit {
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--na-muted, var(--global-text-color-light));
+  padding: 7px 10px 0;
+}
+.na-page #weak-interactions .wi-credit a {
+  color: var(--na-link, var(--global-theme-color));
+}
+.na-page #weak-interactions .wi-credit a:hover {
+  text-decoration: underline;
+}
 @media (max-width: 760px) {
   .na-page #weak-interactions .weak-scenarios { grid-template-columns: 1fr; gap: 20px; }
 }
@@ -63,7 +76,7 @@
     <a href="{{ '/assets/img/nuclear_astrophysics/weak_interactions/nustar140219c.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
       <img src="{{ '/assets/img/nuclear_astrophysics/weak_interactions/nustar140219c.jpg' | relative_url }}" alt="Illustration of a core-collapse supernova" loading="lazy">
     </a>
-    <!-- Add verified original image credit and source link here before public release. -->
+    <div class="wi-credit">Image credit: <a href="https://www.jpl.nasa.gov/images/pia17844-evolution-of-a-supernova/" target="_blank" rel="noopener noreferrer">NASA/CXC/SAO/JPL-Caltech</a></div>
     <div class="weak-card-content">
       <h4>Core-collapse Supernovae</h4>
       <p>Electron capture on nuclei and free protons reduces the electron fraction and electron degeneracy pressure during stellar core collapse. It influences the evolution of the collapsing core, neutrino emission and the subsequent explosion dynamics.</p>
@@ -74,7 +87,7 @@
       <source src="{{ '/assets/img/nuclear_astrophysics/weak_interactions/type1a_sn.mp4' | relative_url }}" type="video/mp4">
       Your browser does not support embedded videos.
     </video>
-    <!-- Add verified original video credit and source link here before public release. -->
+    <div class="wi-credit">Animation credit: <a href="https://imagine.gsfc.nasa.gov/educators/programs/cosmictimes/universe_mashup/archive/pages/type_1a_supernova.html" target="_blank" rel="noopener noreferrer">Walt Feimer, NASA/GSFC</a></div>
     <div class="weak-card-content">
       <h4>Type Ia Supernovae</h4>
       <p>Electron capture during thermonuclear burning at high densities drives the stellar material towards neutron-rich compositions, influencing the production of iron-group elements and the energetics of the explosion.</p>
@@ -84,7 +97,7 @@
     <a href="{{ '/assets/img/nuclear_astrophysics/weak_interactions/Fast-spinning_neutron_star.jpg' | relative_url }}" target="_blank" rel="noopener noreferrer">
       <img src="{{ '/assets/img/nuclear_astrophysics/weak_interactions/Fast-spinning_neutron_star.jpg' | relative_url }}" alt="Illustration of an accreting neutron star" loading="lazy">
     </a>
-    <!-- Add verified original image credit and source link here before public release. -->
+    <div class="wi-credit">Image credit: <a href="https://www.esa.int/ESA_Multimedia/Images/2007/02/Fast-spinning_neutron_star" target="_blank" rel="noopener noreferrer">NASA/Dana Berry (via ESA)</a></div>
     <div class="weak-card-content">
       <h4>Accreting Neutron Stars</h4>
       <p>As accreted matter is compressed to higher densities, successive electron captures modify the composition and thermal structure of the crust. Electron capture and &beta;<sup>&minus;</sup> decay can form Urca cycles, resulting in neutrino and antineutrino emission and localized cooling.</p>
