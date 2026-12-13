@@ -208,8 +208,7 @@ Only when the temperature dropped to about 0.1 MeV (~10<sup>9</sup> K), a few mi
 </section>
 {% include stellar_nucleosynthesis.md %}
 <section id="weak-interactions" class="na-panel" role="tabpanel" aria-labelledby="na-tab-weak-interactions" tabindex="0" hidden>
-<h2>Weak Interaction Rates and Urca Cooling in Neutron Stars</h2>
-<div class="na-pending"><p>Section under development.</p><ul><li>Electron capture, beta decay and neutrino cooling in neutron-star crusts.</li><li>(d,<sup>2</sup>He) charge-exchange measurements at FRIB, including <sup>33</sup>Al.</li><li>Gamow&ndash;Teller strengths and experimentally constrained weak-interaction rates.</li></ul></div>
+{% include weak_interactions.md %}
 </section>
 </div>
 <script>
