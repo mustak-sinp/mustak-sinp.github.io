@@ -10,14 +10,14 @@ nav_order: 6
 ## Upcoming Nuclear Physics Conferences
 
 - [NuPECC Conference List](https://www.nupecc.org/?display=events)
-- [JINA-CEE Conference List](https://www.jinaweb.org/science-research/scientific-resources/conference-list)
+- [CeNAM Conference List](https://www.cenamweb.org/events/cenam-workshops-conferences)
 
 ## Useful Nuclear Physics Links
 
 - [NNDC](https://www.nndc.bnl.gov/)
 - [TUNL Nuclear Data Project](https://nucldata.tunl.duke.edu/)
 - [Nuclear Data Center (KAERI)](https://atom.kaeri.re.kr/)
-- [JINA-CEE Scientific Resources](https://www.jinaweb.org/science-research/scientific-resources)
+- [CeNAM Scientific Resources](https://www.cenamweb.org/science-research/scientific-resources)
 - [LISE++](https://lise.nscl.msu.edu/lise.html)
 - [Reaction Codes](https://sites.google.com/view/opticalpotentials/reaction-codes)
 - [Computer Physics Communications](https://data.mendeley.com/journal/00104655?CPC)
