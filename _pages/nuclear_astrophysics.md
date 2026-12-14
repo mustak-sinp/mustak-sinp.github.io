@@ -129,7 +129,7 @@ html[data-theme="dark"] .na-page { --na-accent:var(--design-accent,#2698ba); --n
 <div class="na-tabs" role="tablist" aria-label="Nuclear astrophysics research themes">
 <button type="button" class="na-tab" role="tab" id="na-tab-bbn" aria-controls="bbn" aria-selected="true" tabindex="0">Big Bang Nucleosynthesis and the Cosmological Lithium Problem</button>
 <button type="button" class="na-tab" role="tab" id="na-tab-stellar-nucleosynthesis" aria-controls="stellar-nucleosynthesis" aria-selected="false" tabindex="-1">Stellar Nucleosynthesis</button>
-<button type="button" class="na-tab" role="tab" id="na-tab-weak-interactions" aria-controls="weak-interactions" aria-selected="false" tabindex="-1">Weak Interaction Rates and Urca Cooling in Neutron Stars</button>
+<button type="button" class="na-tab" role="tab" id="na-tab-weak-interactions" aria-controls="weak-interactions" aria-selected="false" tabindex="-1">Weak Interaction Rates and Isovector Giant Resonances</button>
 </div>
 <section id="bbn" class="na-panel" role="tabpanel" aria-labelledby="na-tab-bbn" tabindex="0">
 <h2>Big Bang Nucleosynthesis and the Cosmological Lithium Problem</h2>
