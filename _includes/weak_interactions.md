@@ -59,7 +59,7 @@
 }
 </style>
 
-<h2>Weak Interaction Rates and Urca Cooling in Neutron Stars</h2>
+<h2>Weak Interaction Rates and Isovector Giant Resonances</h2>
 
 <div class="na-section na-first">
 <h3>Astrophysical Importance of Electron Capture</h3>
@@ -108,4 +108,8 @@
 <p>Among these astrophysical environments, accreting neutron stars provide a particularly interesting example of how nuclear weak interaction processes can influence the thermal evolution of compact stellar objects through Urca cooling in their crusts.</p>
 </div>
 
-<!-- Future subsections: Urca cooling; charge-exchange reactions; experimental investigations. -->
+<!-- Urca cooling subsection will be added here -->
+
+{% include giant_resonances.md %}
+
+<!-- Future subsections: Charge-exchange reactions; experimental investigations. -->
